@@ -1,0 +1,580 @@
+{
+  "benchmark": "CitySandbox Street Corner",
+  "stage": "Stage 1 - street corner built and validated",
+  "verified_date": "2026-11-30",
+  "project": "F:/Projects/Unreal Projects/CitySandbox",
+  "content_root": "/Game/City/Benchmark",
+  "level": "/Game/City/Benchmark/Levels/Lvl_StreetCorner_Benchmark_v4",
+  "notes": [
+    "Only permanently free or currently free assets are listed.",
+    "Do not commit raw Fab/Epic/Quixel content to this public repository.",
+    "Check the live listing price and licence again at download time.",
+    "City Sample Buildings and City Sample Vehicles are UE-Only Content.",
+    "City Sample hero buildings are assembled from the main prefab plus the matching Level01 podium at the same actor Z.",
+    "Beauty stills use a capture exposure; gameplay uses manual -1 EV."
+  ],
+  "assets": [
+    {
+      "key": "city_sample_buildings",
+      "title": "City Sample Buildings",
+      "seller": "Epic Games",
+      "url": "https://www.fab.com/listings/008fe959-5511-428e-93bd-f99b1179f6d5",
+      "listing_id": "008fe959-5511-428e-93bd-f99b1179f6d5",
+      "price_usd": 0.0,
+      "price_status": "free_at_verification",
+      "permanence": "not_tagged_permanent",
+      "licence": "Fab Standard + UE-Only Content (Unreal Engine-based products only)",
+      "engine_versions": [
+        "UE_5.0",
+        "UE_5.1",
+        "UE_5.2",
+        "UE_5.3",
+        "UE_5.4"
+      ],
+      "install_option": {
+        "assetFormat": "unreal-engine",
+        "engineVersion": "UE_5.4",
+        "distributionMethod": "asset_pack"
+      },
+      "contents": "2,000+ modular building pieces; classic and modern styles; corner/wall/entrance levels; some pillars/rotundas; packed building prefabs",
+      "status": "installed_stage0_passed",
+      "target": "/Game/CitySampleBuildings",
+      "installed": {
+        "content_path": "/Game/CitySampleBuildings",
+        "files": 10779,
+        "size_gb": 14.29,
+        "styles": [
+          "CH",
+          "NY",
+          "SF"
+        ],
+        "tested_kit": "/Game/CitySampleBuildings/Building/CH/A/Kit_Bldg_CHa_L1_A",
+        "tested_kit_meshes": 9,
+        "module_floor_height_cm": 500,
+        "nanite": true,
+        "module_lods": 1,
+        "module_simple_collision": true,
+        "module_materials": [
+          "M_Bldg_block_limestone_beige",
+          "M_Bldg_glass",
+          "M_Bldg_metal_brass",
+          "M_Bldg_paintedMetal_black"
+        ],
+        "prefab_candidates": [
+          {
+            "name": "BPP_Bldg_Hero_CHA_A01_N1",
+            "size_cm": [
+              4130.4,
+              8693.0,
+              3834.7
+            ],
+            "static_mesh_components": 26,
+            "role": "classic ornate mid-rise hero candidate"
+          },
+          {
+            "name": "BPP_CHA_Ref_N1",
+            "size_cm": [
+              3907.6,
+              4357.6,
+              13576.8
+            ],
+            "static_mesh_components": 72,
+            "role": "landmark tower/background candidate"
+          },
+          {
+            "name": "BPP_Bldg_Hero_CHA_A01_Level01_N1",
+            "size_cm": [
+              3671.2,
+              8683.7,
+              516.4
+            ],
+            "static_mesh_components": 4,
+            "role": "ground-floor-only study; not a complete building"
+          }
+        ]
+      }
+    },
+    {
+      "key": "city_street_props",
+      "title": "City Street Props",
+      "seller": "Dekogon Studios",
+      "url": "https://www.fab.com/listings/717d655e-923f-4c03-bc0b-3509fd1b0ec8",
+      "listing_id": "717d655e-923f-4c03-bc0b-3509fd1b0ec8",
+      "price_usd": 0.0,
+      "price_status": "free_at_verification",
+      "permanence": "not_tagged_permanent",
+      "licence": "Fab Standard",
+      "engine_versions": [
+        "UE_5.0",
+        "UE_5.1",
+        "UE_5.2",
+        "UE_5.3",
+        "UE_5.4",
+        "UE_5.5",
+        "UE_5.6",
+        "UE_5.7",
+        "UE_5.8"
+      ],
+      "install_option": {
+        "assetFormat": "unreal-engine",
+        "engineVersion": "UE_5.8",
+        "distributionMethod": "asset_pack"
+      },
+      "contents": "305 meshes; layered PBR materials; Nanite; Lumen demo scene; Matrix Awakens street dressing",
+      "status": "installed_used",
+      "target": "/Game/Deko_MatrixDemo",
+      "installed": {
+        "content_path": "/Game/Deko_MatrixDemo",
+        "files": 751,
+        "size_gb": 5.73,
+        "used": [
+          "SM_BLDG_Prop_Clock_Corner_A01_N1",
+          "SM_CTY_StreetSign_A01_N1"
+        ]
+      }
+    },
+    {
+      "key": "city_sample_vehicles",
+      "title": "City Sample Vehicles",
+      "seller": "Epic Games",
+      "url": "https://www.fab.com/listings/2909157b-ddfa-4cef-a925-69dc2467021f",
+      "listing_id": "2909157b-ddfa-4cef-a925-69dc2467021f",
+      "price_usd": 0.0,
+      "price_status": "free_at_verification",
+      "permanence": "not_tagged_permanent",
+      "licence": "Fab Standard + UE-Only Content (Unreal Engine-based products only)",
+      "engine_versions": [
+        "UE_5.0",
+        "UE_5.1",
+        "UE_5.2",
+        "UE_5.3"
+      ],
+      "install_option": {
+        "assetFormat": "unreal-engine",
+        "engineVersion": "UE_5.3",
+        "distributionMethod": "asset_pack"
+      },
+      "contents": "13 vehicles: sedan, coupe, SUV, hatchback, sports car, pickup, semi, garbage truck, taxi, bus, delivery van",
+      "status": "installed_used",
+      "target": "/Game/CitySampleVehicles",
+      "installed": {
+        "content_path": "/Game/CitySampleVehicles",
+        "files": 1405,
+        "size_gb": 7.4,
+        "used": [
+          "SM_vehCar_vehicle02_LOD",
+          "SM_vehCar_vehicle03_LOD",
+          "SM_vehVan_vehicle01_LOD"
+        ]
+      }
+    },
+    {
+      "key": "megascans_asphalt_road",
+      "title": "Asphalt Road",
+      "seller": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/fc52e5d3-8c95-4e0e-af45-0763cbd3ffd9",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "free_indefinitely_since_2026-11-05",
+      "licence": "Fab Standard",
+      "contents": "Texture set + glTF; 2x2 m scan; 4096 px/m; full PBR maps",
+      "status": "deferred_not_used",
+      "target": "/Game/City/Benchmark/Materials/Megascans",
+      "reason": "Poly Haven asphalt/concrete/tree and the existing M_Curb were used for Stage 1; Megascans remains a later upgrade."
+    },
+    {
+      "key": "megascans_concrete_sidewalk",
+      "title": "Concrete Sidewalk",
+      "seller": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/c6ceb7d9-54bb-4beb-98f0-14a9afd58113",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "free_indefinitely_since_2026-11-05",
+      "licence": "Fab Standard",
+      "contents": "Texture set + glTF; 2x2 m scan; 4096 px/m; full PBR maps",
+      "status": "deferred_not_used",
+      "target": "/Game/City/Benchmark/Materials/Megascans",
+      "reason": "Poly Haven asphalt/concrete/tree and the existing M_Curb were used for Stage 1; Megascans remains a later upgrade."
+    },
+    {
+      "key": "megascans_street_curbs",
+      "title": "Street Curbs",
+      "seller": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/30f9c32a-7ddb-44ce-8ac1-5c878dd752a2",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "free_indefinitely_since_2026-11-05",
+      "licence": "Fab Standard",
+      "contents": "FBX/glTF/GLB/USDZ; 0.17 x 1.04 x 0.12 m; 5459 px/m; open mesh",
+      "status": "deferred_not_used",
+      "target": "/Game/City/Benchmark/Meshes/Megascans",
+      "reason": "Poly Haven asphalt/concrete/tree and the existing M_Curb were used for Stage 1; Megascans remains a later upgrade."
+    },
+    {
+      "key": "megascans_brick_facade",
+      "title": "Brick Facade",
+      "seller": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/efa35b96-cb00-48b1-9402-fd35ede9dcf6",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "free_indefinitely_since_2026-11-05",
+      "licence": "Fab Standard",
+      "contents": "Texture set + glTF; 2x2 m scan; 4096 px/m; full PBR maps",
+      "status": "deferred_not_used",
+      "target": "/Game/City/Benchmark/Materials/Megascans",
+      "reason": "Poly Haven asphalt/concrete/tree and the existing M_Curb were used for Stage 1; Megascans remains a later upgrade."
+    },
+    {
+      "key": "megascans_norway_maple",
+      "title": "Norway Maple",
+      "seller": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/1f65d477-f44e-4ccb-95c1-788c99e33b56",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "free_indefinitely_since_2026-11-05",
+      "licence": "Fab Standard",
+      "contents": "15 tree assets; 8 forest, 2 field, 3 saplings, 2 seedlings; LODs, seasonal shader, wind",
+      "status": "deferred_not_used",
+      "target": "/Game/City/Benchmark/Vegetation/Megascans",
+      "reason": "Poly Haven asphalt/concrete/tree and the existing M_Curb were used for Stage 1; Megascans remains a later upgrade."
+    },
+    {
+      "key": "prophaus_road_markings",
+      "title": "Road Markings | Streets | Game Ready | PBR",
+      "seller": "PropHaus",
+      "url": "https://www.fab.com/listings/2d63a9ab-3557-4ba6-85c0-0c4b00aad973",
+      "listing_id": "2d63a9ab-3557-4ba6-85c0-0c4b00aad973",
+      "price_usd": 0.0,
+      "price_status": "free_at_verification",
+      "permanence": "not_tagged_permanent",
+      "licence": "Fab Standard",
+      "engine_versions": [
+        "UE_5.3",
+        "UE_5.4",
+        "UE_5.5",
+        "UE_5.6",
+        "UE_5.7",
+        "UE_5.8"
+      ],
+      "install_option": {
+        "assetFormat": "unreal-engine",
+        "engineVersion": "UE_5.8",
+        "distributionMethod": "asset_pack"
+      },
+      "contents": "13 flat road-marking meshes; 4096 PBR; 4 LODs; no collision",
+      "status": "deferred_not_used",
+      "target": "/Game/Fab/PropHausRoadMarkings",
+      "reason": "Road paint was built from Unreal materials for Stage 1; PropHaus remains optional."
+    },
+    {
+      "key": "polyhaven_qwantani_late_afternoon",
+      "title": "Qwantani Late Afternoon (Pure Sky)",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/qwantani_late_afternoon_puresky",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "24K max EXR/HDR; clear late-afternoon pure sky; low warm sun",
+      "status": "imported_unused",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Lighting",
+      "reason": "HDR imported for a later sky pass; the final benchmark uses SkyAtmosphere."
+    },
+    {
+      "key": "polyhaven_fire_hydrant",
+      "title": "Fire Hydrant",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/fire_hydrant",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "8K; 86,316 tris; clean/worn variants; ~0.87 x 0.32 x 0.80 m",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Props/fire_hydrant_4k"
+    },
+    {
+      "key": "polyhaven_modular_street_seating",
+      "title": "Modular Street Seating",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/modular_street_seating",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "4K; 25,156 tris; straight and curved bench modules",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Props/modular_street_seating_4k",
+      "usage": "Two benches assembled from seat, back, legs, arms, supports and crossbar meshes."
+    },
+    {
+      "key": "polyhaven_metal_trash_can",
+      "title": "Metal Trash Can",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/metal_trash_can",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "8K; 13,960 tris; weathered metal bin",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Props/metal_trash_can_4k"
+    },
+    {
+      "key": "polyhaven_street_lamp_01",
+      "title": "Street Lamp 01",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/street_lamp_01",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "8K; 30,610 tris; 3.87 m cast-iron street lamp",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Props/street_lamp_01_4k"
+    },
+    {
+      "key": "polyhaven_modular_fire_escape",
+      "title": "Modular Fire Escape",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/modular_fire_escape",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "8K; 11,322 tris; platforms, ladder, stairs, railings",
+      "status": "downloaded_unused",
+      "target": "/Game/City/Benchmark/Props",
+      "reason": "Downloaded as a future façade-detail option; not imported or placed."
+    },
+    {
+      "key": "ambientcg_roadlines035b",
+      "title": "RoadLines035B",
+      "seller": "ambientCG",
+      "url": "https://ambientcg.com/view?id=RoadLines035B",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "Crosswalk decal maps: Color, Normal, Roughness, Displacement, Opacity, AO",
+      "status": "deferred_not_used",
+      "target": "/Game/City/Benchmark/Materials/Decals",
+      "reason": "Not needed; the Stage 1 crosswalks and lane paint are Unreal meshes."
+    },
+    {
+      "key": "polyhaven_asphalt_02",
+      "title": "Asphalt 02",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/asphalt_02",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "4K diffuse, OpenGL normal, roughness and AO maps; scanned asphalt",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Textures/asphalt_02",
+      "used_by": "MI_Bench_Asphalt (world-position tiling 0.25)"
+    },
+    {
+      "key": "polyhaven_concrete_floor_worn_001",
+      "title": "Worn Concrete Floor 001",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "4K diffuse, OpenGL normal, roughness and AO maps; worn concrete",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Textures/concrete_floor_worn_001",
+      "used_by": "MI_Bench_Sidewalk (world-position tiling 0.25)"
+    },
+    {
+      "key": "polyhaven_tree_small_02",
+      "title": "Tree Small 02",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/tree_small_02",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "contents": "4K scanned young/sparse tree; branch and leaf maps",
+      "status": "installed_used",
+      "target": "/Game/City/Benchmark/Imported/PolyHaven/Props/tree_small_02_4k",
+      "usage": "Three street trees with tree pits; sparse late-autumn read is a known limitation."
+    }
+  ],
+  "optional": [
+    {
+      "key": "traffic_sign_pack_vol1",
+      "title": "Traffic Sign Pack VOL1",
+      "seller": "Broken Project",
+      "url": "https://www.fab.com/listings/8253c19b-9d6c-405c-9404-37559697163e",
+      "price_usd": 0.0,
+      "price_status": "free_at_verification",
+      "permanence": "not_tagged_permanent",
+      "licence": "Fab Standard",
+      "status": "not_downloaded",
+      "reason": "Only if City Street Props lacks suitable US signs."
+    },
+    {
+      "key": "polyhaven_modular_urban_apartments_facade",
+      "title": "Modular Urban Apartments Facade",
+      "seller": "Poly Haven",
+      "url": "https://polyhaven.com/a/modular_urban_apartments_facade",
+      "price_usd": 0.0,
+      "price_status": "free",
+      "permanence": "cc0_permanent",
+      "licence": "CC0 1.0",
+      "status": "not_downloaded",
+      "reason": "Optional background facade only; not part of the primary City Sample style."
+    }
+  ],
+  "status": "validated_playable_1440p",
+  "benchmark_layout": {
+    "hero": {
+      "main": "BPP_Bldg_Hero_CHA_A01_N1",
+      "base": "BPP_Bldg_Hero_CHA_A01_Level01_N1",
+      "location_cm": [
+        3915,
+        6196,
+        15
+      ],
+      "yaw_deg": 180,
+      "assembly_note": "The main prefab starts at L02 (500 cm above its pivot); Level01 is the missing 5 m ground-floor podium. Both actors share a pivot and are placed at the same Z. align_pair() verifies base bottom = 15 cm and main bottom = base top."
+    },
+    "tower": {
+      "main": "BPP_CHA_Ref_N1",
+      "base": "BPP_CHA_Ref_Level01_N1",
+      "location_cm": [
+        -9000,
+        7000,
+        15
+      ],
+      "yaw_deg": 0
+    },
+    "player_start_cm": [
+      -1800,
+      -1800,
+      100
+    ],
+    "player_start_yaw_deg": 45,
+    "road_grid": {
+      "block_size_cm": 10650,
+      "road_width_cm": 2700,
+      "sidewalk_height_cm": 15,
+      "curb_width_cm": 20,
+      "crosswalks": "Four continental crossings, 15 bars each, corner squares left clear"
+    },
+    "collision": [
+      "Invisible BlockAll box around the hero footprint (4130 x 8692 x 4000 cm)",
+      "Invisible BlockAll box around the tower footprint (3910 x 4360 x 13580 cm)",
+      "Prefab per-mesh collision is used where present; the boxes guarantee façades"
+    ],
+    "lighting": {
+      "sun": "pitch -38, yaw 90, 8.0, 5600 K",
+      "west_fill": "pitch -20, yaw 0, 2.0, no shadows, priority 0",
+      "primary_forward_shading_priority": 1,
+      "skylight_intensity": 5.0
+    },
+    "exposure": {
+      "game": "Manual, -1 EV",
+      "beauty_stills": "Histogram clamped at EV100 0.85; capture-only",
+      "post_process": "bloom 0.30, vignette 0.12, motion blur 0"
+    }
+  },
+  "performance_1440p": {
+    "method": "Standalone game (-game), 2560x1440, windowed, VSync off, t.MaxFPS 0, stat unit/stat fps",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_vram_gb": 16,
+    "cpu": "AMD Ryzen 9 7900X",
+    "ram_gb": 32,
+    "engine": "UE 5.9, DX12 SM6, Lumen, Nanite, VSM",
+    "fps_min": 110.5,
+    "fps_max": 122.47,
+    "frame_ms_min": 8.17,
+    "frame_ms_max": 9.48,
+    "gpu_ms_min": 7.3,
+    "gpu_ms_max": 7.55,
+    "draws_min": 156,
+    "draws_max": 400,
+    "prims_min": 201000,
+    "prims_max": 957000,
+    "target_60fps_met": true,
+    "evidence": [
+      "Saved/CityCaptures/game_jump_1440p.png (110.50 FPS)",
+      "Saved/CityCaptures/game_idle_1440p.png (122.47 FPS)",
+      "Saved/CityCaptures/game_building_collision_1440p.png (119.98 FPS)"
+    ]
+  },
+  "validation": {
+    "pie_spawn": {
+      "world": "UEDPIE_0_Lvl_StreetCorner_Benchmark_v4",
+      "pawn_class": "BP_ThirdPersonCharacter_C",
+      "pawn_location_cm": [
+        -1800.0,
+        -1800.0,
+        107.2
+      ],
+      "movement_mode": "MOVE_WALKING",
+      "max_walk_speed": 600.0,
+      "jump_velocity": 500.0,
+      "jump_max_count": 1,
+      "enhanced_input_handlers": [
+        "IA_Move",
+        "IA_Jump",
+        "IA_Look",
+        "IA_MouseLook"
+      ],
+      "camera_boom": {
+        "do_collision_test": true,
+        "probe_channel": "ECC_CAMERA",
+        "target_arm_length": 400.0
+      }
+    },
+    "standalone_input_test": {
+      "resolution": "2560x1440",
+      "forward_walk": "W held 1.2 s; character crossed the intersection",
+      "jump": "Space while moving; mid-air screenshot captured",
+      "building_collision": "W held 7 s; character stepped up the curb and stopped at the hero façade"
+    },
+    "collision_traces": {
+      "sidewalk_z_cm": 15.0,
+      "road_z_cm": 0.0,
+      "curb_x_cm": -1335.0,
+      "parked_car_z_cm": 175.3,
+      "bench_z_cm": 86.7,
+      "hero_west_wall_x_cm": 2124.9,
+      "hero_south_facade": "per-mesh collision incomplete; BlockAll box added and verified"
+    },
+    "original_city": {
+      "level": "/Game/City/Levels/Lvl_CitySandbox",
+      "umap_bytes": 879501,
+      "last_write": "2026-11-30 16:36:55",
+      "startup_map_unchanged": true,
+      "status": "untouched"
+    }
+  },
+  "wasm": {
+    "tested": false,
+    "status": "not_supported",
+    "reason": "No Emscripten SDK is installed. The project is DX12/SM6 with Lumen, Nanite, VSM and UE-Only City Sample content; this is not a browser target.",
+    "do_not_claim": "Do not claim browser/WASM compatibility without an actual port, web-target engine build and licence review."
+  },
+  "screenshots": {
+    "repository_thumbnails": "docs/benchmark/",
+    "full_size": "F:/Projects/Unreal Projects/CitySandbox/Saved/CityCaptures",
+    "beauty": [
+      "benchmark_final_hero.png",
+      "benchmark_final_street.png",
+      "benchmark_final_corner.png",
+      "benchmark_final_south.png",
+      "benchmark_final_aerial.png"
+    ],
+    "gameplay": [
+      "game_jump_1440p.png",
+      "game_idle_1440p.png",
+      "game_building_collision_1440p.png"
+    ]
+  }
+}
