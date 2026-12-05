@@ -1,0 +1,745 @@
+{
+ "counts": {
+  "DirectionalLight": 2,
+  "SkyLight": 1,
+  "SkyAtmosphere": 1,
+  "VolumetricCloud": 1,
+  "ExponentialHeightFog": 1,
+  "PostProcessVolume": 1,
+  "StaticMeshActor": 228,
+  "BPP_Bldg_Hero_CHA_A01_N1_C": 1,
+  "BPP_Bldg_Hero_CHA_A01_Level01_N1_C": 1,
+  "BPP_CHA_Ref_N1_C": 1,
+  "BPP_CHA_Ref_Level01_N1_C": 1,
+  "PlayerStart": 1
+ },
+ "total": 240,
+ "actors": [
+  {
+   "label": "BENCH_Bench_A_arm_rest_01",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_arm_rest_02",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_back_support_l",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_back_support_r",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_crossbar",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_legs_double",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_legs_single",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_seat",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_A_seat_back",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3000.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_arm_rest_01",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_arm_rest_02",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_back_support_l",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_back_support_r",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_crossbar",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_legs_double",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_legs_single",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_seat",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Bench_B_seat_back",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4800.0,
+    1700.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_CornerClock",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    1650.0,
+    1660.0,
+    46.6
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Hero_Base",
+   "class": "BPP_Bldg_Hero_CHA_A01_Level01_N1_C",
+   "folder": "City/Benchmark",
+   "loc": [
+    3915.0,
+    6196.0,
+    15.0
+   ],
+   "instances": 87
+  },
+  {
+   "label": "BENCH_Hero_CHA",
+   "class": "BPP_Bldg_Hero_CHA_A01_N1_C",
+   "folder": "City/Benchmark",
+   "loc": [
+    3915.0,
+    6196.0,
+    15.0
+   ],
+   "instances": 424
+  },
+  {
+   "label": "BENCH_Hydrant",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    1750.0,
+    1520.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Lamp_0",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    1900.0,
+    1450.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Lamp_1",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    5700.0,
+    1450.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_ParkedCar_A",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    2700.0,
+    -1000.0,
+    -0.4
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_ParkedCar_B",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    6100.0,
+    -1000.0,
+    1.7
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_ParkedVan",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    -1000.0,
+    3400.0,
+    -0.7
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_StreetSign",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    1530.0,
+    1530.0,
+    330.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Tower_Base",
+   "class": "BPP_CHA_Ref_Level01_N1_C",
+   "folder": "City/Benchmark",
+   "loc": [
+    -9000.0,
+    7000.0,
+    15.4
+   ],
+   "instances": 68
+  },
+  {
+   "label": "BENCH_Tower_CHA",
+   "class": "BPP_CHA_Ref_N1_C",
+   "folder": "City/Benchmark",
+   "loc": [
+    -9000.0,
+    7000.0,
+    15.4
+   ],
+   "instances": 2108
+  },
+  {
+   "label": "BENCH_Trash_0",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    3350.0,
+    1480.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Trash_1",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    5050.0,
+    1480.0,
+    15.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Tree_0",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    2300.0,
+    1450.0,
+    18.3
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Tree_1",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    4200.0,
+    1450.0,
+    18.6
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Tree_2",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark",
+   "loc": [
+    5550.0,
+    1450.0,
+    18.1
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_HeroCollision",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Collision",
+   "loc": [
+    3915.0,
+    6196.0,
+    2000.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_TowerCollision",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Collision",
+   "loc": [
+    -9000.0,
+    7000.0,
+    6790.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Boundary_E",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Gameplay",
+   "loc": [
+    10500.0,
+    0.0,
+    500.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Boundary_N",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Gameplay",
+   "loc": [
+    0.0,
+    10500.0,
+    500.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Boundary_S",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Gameplay",
+   "loc": [
+    0.0,
+    -10500.0,
+    500.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_Boundary_W",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Gameplay",
+   "loc": [
+    -10500.0,
+    0.0,
+    500.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_PlayerStart",
+   "class": "PlayerStart",
+   "folder": "City/Benchmark/Gameplay",
+   "loc": [
+    -1800.0,
+    -1800.0,
+    100.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_NE_S",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    6675.0,
+    1345.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_NE_W",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    1345.0,
+    6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_NW_E",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    -1345.0,
+    6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_NW_S",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    -6675.0,
+    1345.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_SE_N",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    6675.0,
+    -1345.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_SE_W",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    1345.0,
+    -6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_SW_E",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    -1345.0,
+    -6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "CURB_SW_N",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    -6675.0,
+    -1345.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "ROAD_Base",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "SIDEWALK_NE",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    6675.0,
+    6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "SIDEWALK_NW",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    -6675.0,
+    6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "SIDEWALK_SE",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    6675.0,
+    -6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "SIDEWALK_SW",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Ground",
+   "loc": [
+    -6675.0,
+    -6675.0,
+    7.5
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_FillSun",
+   "class": "DirectionalLight",
+   "folder": "City/Benchmark/Lighting",
+   "loc": [
+    0.0,
+    0.0,
+    3000.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_SignPole",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Props",
+   "loc": [
+    1530.0,
+    1530.0,
+    165.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_TreePit_0",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Props",
+   "loc": [
+    2300.0,
+    1450.0,
+    15.4
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_TreePit_1",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Props",
+   "loc": [
+    4200.0,
+    1450.0,
+    15.4
+   ],
+   "instances": 0
+  },
+  {
+   "label": "BENCH_TreePit_2",
+   "class": "StaticMeshActor",
+   "folder": "City/Benchmark/Props",
+   "loc": [
+    5550.0,
+    1450.0,
+    15.4
+   ],
+   "instances": 0
+  },
+  {
+   "label": "HeightFog",
+   "class": "ExponentialHeightFog",
+   "folder": "City/Environment",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "PostProcess",
+   "class": "PostProcessVolume",
+   "folder": "City/Environment",
+   "loc": [
+    0.0,
+    0.0,
+    1000.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "SkyAtmosphere",
+   "class": "SkyAtmosphere",
+   "folder": "City/Environment",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "SkyLight",
+   "class": "SkyLight",
+   "folder": "City/Environment",
+   "loc": [
+    0.0,
+    0.0,
+    1000.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "Sun",
+   "class": "DirectionalLight",
+   "folder": "City/Environment",
+   "loc": [
+    0.0,
+    0.0,
+    6000.0
+   ],
+   "instances": 0
+  },
+  {
+   "label": "VolumetricCloud",
+   "class": "VolumetricCloud",
+   "folder": "City/Environment",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "instances": 0
+  }
+ ]
+}

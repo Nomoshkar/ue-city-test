@@ -3,10 +3,17 @@
 A realistic, playable third-person street corner built in Unreal Engine 5.9 from
 free City Sample content, Poly Haven CC0 scans and Unreal-native materials.
 
-**Status: Stage 1 complete.** The benchmark is built at
-`/Game/City/Benchmark/Levels/Lvl_StreetCorner_Benchmark_v4`, playable, and
-measured at **110–122 FPS at 2560×1440** on an RTX 4080 SUPER. The original
-`Lvl_CitySandbox` is unchanged.
+**Status: Stage 3 complete.** The Stage 1 benchmark remains unchanged at
+`/Game/City/Benchmark/Levels/Lvl_StreetCorner_Benchmark_v4`, and Stage 2 remains
+at `/Game/City/Stage2/Levels/Lvl_DowntownBlock_Stage2`. Stage 3 adds moving
+traffic, five AI pedestrians, animated signal phases and facade detail at
+`/Game/City/Stage3/Levels/Lvl_DowntownBlock_Stage3`. Native 1440p is currently
+**25.7–29.2 FPS** because the RTX 4080 SUPER is software-capped at 150 W versus
+its 320 W default; the 67% performance preset reaches **72.01 FPS** at
+1715×965 internal resolution. The original `Lvl_CitySandbox`, Stage 1 and
+Stage 2 levels are unchanged. See
+[`stage3_report.md`](stage3_report.md) for the Stage 3 changes, captures,
+power-cap evidence and deferred work.
 
 ![Hero still](../../docs/benchmark/benchmark_final_hero.jpg)
 

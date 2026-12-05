@@ -1,0 +1,1297 @@
+[
+  {
+    "path": "/Game/City/Benchmark/Imported/PolyHaven/Props/tree_small_02_4k/StaticMeshes/tree_small_02_4k",
+    "name": "tree_small_02_4k",
+    "origin": [
+      14.94,
+      76.36,
+      225.43
+    ],
+    "extent": [
+      145.84,
+      214.62,
+      227.84
+    ],
+    "size": [
+      291.67,
+      429.25,
+      455.67
+    ],
+    "materials": [
+      "tree_small_02_branches",
+      "tree_small_02_leaves",
+      "tree_small_02_trunk"
+    ]
+  },
+  {
+    "path": "/Game/City/Benchmark/Imported/PolyHaven/Props/street_lamp_01_4k/StaticMeshes/street_lamp_01_4k",
+    "name": "street_lamp_01_4k",
+    "origin": [
+      0.0,
+      0.0,
+      193.53
+    ],
+    "extent": [
+      35.22,
+      19.32,
+      193.53
+    ],
+    "size": [
+      70.43,
+      38.65,
+      387.06
+    ],
+    "materials": [
+      "street_lamp_01",
+      "street_lamp_01_glass",
+      "street_lamp_01_bulb"
+    ]
+  },
+  {
+    "path": "/Game/City/Benchmark/Imported/PolyHaven/Props/fire_hydrant_4k/StaticMeshes/fire_hydrant",
+    "name": "fire_hydrant",
+    "origin": [
+      -30.08,
+      1.53,
+      39.96
+    ],
+    "extent": [
+      12.71,
+      14.19,
+      39.97
+    ],
+    "size": [
+      25.42,
+      28.37,
+      79.95
+    ],
+    "materials": [
+      "fire_hydrant"
+    ]
+  },
+  {
+    "path": "/Game/City/Benchmark/Imported/PolyHaven/Props/metal_trash_can_4k/StaticMeshes/metal_trash_can",
+    "name": "metal_trash_can",
+    "origin": [
+      50.0,
+      0.0,
+      45.32
+    ],
+    "extent": [
+      30.67,
+      27.62,
+      45.31
+    ],
+    "size": [
+      61.34,
+      55.24,
+      90.62
+    ],
+    "materials": [
+      "metal_trash_can"
+    ]
+  },
+  {
+    "path": "/Game/City/Benchmark/Imported/PolyHaven/Props/modular_street_seating_4k/StaticMeshes/seat",
+    "name": "seat",
+    "origin": [
+      -116.0,
+      0.0,
+      43.75
+    ],
+    "extent": [
+      92.0,
+      30.0,
+      1.25
+    ],
+    "size": [
+      184.0,
+      60.0,
+      2.5
+    ],
+    "materials": [
+      "modular_street_seating_timber"
+    ]
+  },
+  {
+    "path": "/Game/City/Benchmark/Imported/PolyHaven/Props/modular_street_seating_4k/StaticMeshes/seat_back",
+    "name": "seat_back",
+    "origin": [
+      -116.0,
+      -31.66,
+      68.05
+    ],
+    "extent": [
+      84.0,
+      4.36,
+      18.15
+    ],
+    "size": [
+      168.0,
+      8.73,
+      36.31
+    ],
+    "materials": [
+      "modular_street_seating_timber"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_TrafficSignal",
+    "name": "SM_TrafficSignal",
+    "origin": [
+      14.5,
+      292.5,
+      319.0
+    ],
+    "extent": [
+      38.5,
+      316.5,
+      319.0
+    ],
+    "size": [
+      77.0,
+      633.0,
+      638.0
+    ],
+    "materials": [
+      "M_Metal_Black",
+      "M_Signal_RedOff",
+      "M_Signal_YellowOff",
+      "M_Signal_GreenOff",
+      "M_Roof_Dark"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_Bench",
+    "name": "SM_Bench",
+    "origin": [
+      0.0,
+      -0.7,
+      63.72
+    ],
+    "extent": [
+      106.0,
+      75.7,
+      63.72
+    ],
+    "size": [
+      212.0,
+      151.39,
+      127.43
+    ],
+    "materials": [
+      "M_Wood_Bench",
+      "M_Metal_Black"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_Streetlight",
+    "name": "SM_Streetlight",
+    "origin": [
+      154.0,
+      0.0,
+      455.0
+    ],
+    "extent": [
+      176.0,
+      22.0,
+      455.0
+    ],
+    "size": [
+      352.0,
+      44.0,
+      910.0
+    ],
+    "materials": [
+      "M_Metal_Green",
+      "M_Lamp_Warm"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_TrashCan",
+    "name": "SM_TrashCan",
+    "origin": [
+      0.0,
+      0.0,
+      47.0
+    ],
+    "extent": [
+      32.0,
+      32.0,
+      47.0
+    ],
+    "size": [
+      64.0,
+      64.0,
+      94.0
+    ],
+    "materials": [
+      "M_Metal_Dark",
+      "M_Metal_Black"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_Hydrant",
+    "name": "SM_Hydrant",
+    "origin": [
+      0.0,
+      0.0,
+      43.0
+    ],
+    "extent": [
+      18.0,
+      18.0,
+      43.0
+    ],
+    "size": [
+      36.0,
+      36.0,
+      86.0
+    ],
+    "materials": [
+      "M_Hydrant_Red"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_ParkingMeter",
+    "name": "SM_ParkingMeter",
+    "origin": [
+      0.0,
+      -1.0,
+      64.5
+    ],
+    "extent": [
+      11.0,
+      8.0,
+      64.5
+    ],
+    "size": [
+      22.0,
+      16.0,
+      129.0
+    ],
+    "materials": [
+      "M_Metal_Black",
+      "M_Metal_Dark"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_Bollard",
+    "name": "SM_Bollard",
+    "origin": [
+      0.0,
+      0.0,
+      49.5
+    ],
+    "extent": [
+      9.0,
+      9.0,
+      49.5
+    ],
+    "size": [
+      18.0,
+      18.0,
+      99.0
+    ],
+    "materials": [
+      "M_Metal_Black"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_Planter",
+    "name": "SM_Planter",
+    "origin": [
+      1.36,
+      0.0,
+      58.0
+    ],
+    "extent": [
+      46.36,
+      45.0,
+      58.0
+    ],
+    "size": [
+      92.72,
+      90.0,
+      116.0
+    ],
+    "materials": [
+      "M_Concrete_Gray",
+      "M_Soil",
+      "M_Leaves"
+    ]
+  },
+  {
+    "path": "/Game/City/Meshes/Props/SM_Grate",
+    "name": "SM_Grate",
+    "origin": [
+      0.0,
+      0.0,
+      2.0
+    ],
+    "extent": [
+      45.0,
+      25.0,
+      2.0
+    ],
+    "size": [
+      90.0,
+      50.0,
+      4.0
+    ],
+    "materials": [
+      "M_Metal_Dark",
+      "M_Metal_Black"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Awning_A01_N1",
+    "name": "SM_BLDG_Prop_BA_Awning_A01_N1",
+    "origin": [
+      2.12,
+      49.95,
+      32.44
+    ],
+    "extent": [
+      143.44,
+      50.6,
+      49.64
+    ],
+    "size": [
+      286.87,
+      101.21,
+      99.28
+    ],
+    "materials": [
+      "MI_BLDG_Prop_BA_Awning_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Awning_B01_N1",
+    "name": "SM_BLDG_Prop_BA_Awning_B01_N1",
+    "origin": [
+      -1.15,
+      37.86,
+      43.24
+    ],
+    "extent": [
+      142.17,
+      38.36,
+      43.74
+    ],
+    "size": [
+      284.34,
+      76.73,
+      87.49
+    ],
+    "materials": [
+      "MI_BLDG_Prop_BA_Awning_B01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Awning_C01_N1",
+    "name": "SM_BLDG_Prop_BA_Awning_C01_N1",
+    "origin": [
+      0.01,
+      37.84,
+      50.77
+    ],
+    "extent": [
+      139.62,
+      37.84,
+      51.85
+    ],
+    "size": [
+      279.24,
+      75.69,
+      103.69
+    ],
+    "materials": [
+      "MI_BLDG_Prop_BA_Awning_C01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Awning_D01_N1",
+    "name": "SM_BLDG_Prop_BA_Awning_D01_N1",
+    "origin": [
+      0.01,
+      37.31,
+      23.39
+    ],
+    "extent": [
+      139.56,
+      37.33,
+      23.41
+    ],
+    "size": [
+      279.12,
+      74.66,
+      46.83
+    ],
+    "materials": [
+      "MI_BLDG_Prop_BA_Awning_D01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Awning_E01_N1",
+    "name": "SM_BLDG_Prop_BA_Awning_E01_N1",
+    "origin": [
+      0.0,
+      103.49,
+      141.68
+    ],
+    "extent": [
+      205.0,
+      103.49,
+      143.71
+    ],
+    "size": [
+      410.0,
+      206.99,
+      287.41
+    ],
+    "materials": [
+      "MI_Awning_E01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Sign_A01_N1",
+    "name": "SM_BLDG_Prop_BA_Sign_A01_N1",
+    "origin": [
+      36.43,
+      0.27,
+      30.0
+    ],
+    "extent": [
+      36.45,
+      6.97,
+      29.76
+    ],
+    "size": [
+      72.91,
+      13.93,
+      59.52
+    ],
+    "materials": [
+      "MI_Sign_Modular_Frame_A01",
+      "MI_BLDG_Prop_BA_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Sign_B01_N1",
+    "name": "SM_BLDG_Prop_BA_Sign_B01_N1",
+    "origin": [
+      36.43,
+      0.27,
+      89.72
+    ],
+    "extent": [
+      36.43,
+      6.97,
+      89.46
+    ],
+    "size": [
+      72.86,
+      13.93,
+      178.92
+    ],
+    "materials": [
+      "MI_Sign_Modular_Frame_A01",
+      "MI_BLDG_Prop_BA_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Sign_C01_N1",
+    "name": "SM_BLDG_Prop_BA_Sign_C01_N1",
+    "origin": [
+      56.47,
+      -0.03,
+      49.91
+    ],
+    "extent": [
+      56.47,
+      14.65,
+      49.91
+    ],
+    "size": [
+      112.93,
+      29.29,
+      99.82
+    ],
+    "materials": [
+      "MI_Sign_Modular_Frame_A01",
+      "MI_BLDG_Prop_BA_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Sign_D01_N1",
+    "name": "SM_BLDG_Prop_BA_Sign_D01_N1",
+    "origin": [
+      34.91,
+      -0.0,
+      29.9
+    ],
+    "extent": [
+      34.91,
+      4.83,
+      30.1
+    ],
+    "size": [
+      69.81,
+      9.65,
+      60.21
+    ],
+    "materials": [
+      "MI_Sign_Modular_Frame_A01",
+      "MI_BLDG_Prop_BA_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Sign_E01_N1",
+    "name": "SM_BLDG_Prop_BA_Sign_E01_N1",
+    "origin": [
+      36.81,
+      -0.0,
+      28.21
+    ],
+    "extent": [
+      36.81,
+      10.0,
+      29.91
+    ],
+    "size": [
+      73.62,
+      20.0,
+      59.81
+    ],
+    "materials": [
+      "MI_Sign_Modular_Frame_A01",
+      "MI_BLDG_Prop_BA_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_Banner_A01_N1",
+    "name": "SM_BLDG_Prop_BA_Banner_A01_N1",
+    "origin": [
+      26.8,
+      -0.14,
+      45.17
+    ],
+    "extent": [
+      26.8,
+      6.12,
+      53.51
+    ],
+    "size": [
+      53.6,
+      12.23,
+      107.02
+    ],
+    "materials": [
+      "MI_Sign_Modular_Frame_A01",
+      "MI_BLDG_Prop_BA_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_BA_ATM_A01_N1",
+    "name": "SM_BLDG_Prop_BA_ATM_A01_N1",
+    "origin": [
+      0.0,
+      24.23,
+      100.68
+    ],
+    "extent": [
+      114.83,
+      24.53,
+      103.99
+    ],
+    "size": [
+      229.67,
+      49.05,
+      207.98
+    ],
+    "materials": [
+      "MI_BLDG_Prop_BA_ATM_A01",
+      "MI_BLDG_Prop_BA_ATM_B01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_StandingSignAd_A01_N1",
+    "name": "SM_StandingSignAd_A01_N1",
+    "origin": [
+      75.6,
+      -72.65,
+      119.9
+    ],
+    "extent": [
+      83.8,
+      88.39,
+      119.9
+    ],
+    "size": [
+      167.6,
+      176.78,
+      239.8
+    ],
+    "materials": [
+      "MI_StandingSignAd_A01",
+      "MI_StandingSignAd_A02",
+      "MI_StandingSignAd_A03"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_StandingSignAd_B02_N1",
+    "name": "SM_StandingSignAd_B02_N1",
+    "origin": [
+      75.6,
+      -72.65,
+      119.9
+    ],
+    "extent": [
+      83.8,
+      88.39,
+      119.9
+    ],
+    "size": [
+      167.6,
+      176.78,
+      239.8
+    ],
+    "materials": [
+      "MI_StandingSignAd_A01",
+      "MI_StandingSignAd_B03",
+      "MI_StandingSignAd_B05"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_CTY_StreetSign_A01_N1",
+    "name": "SM_CTY_StreetSign_A01_N1",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extent": [
+      12.48,
+      0.25,
+      8.49
+    ],
+    "size": [
+      24.95,
+      0.51,
+      16.98
+    ],
+    "materials": [
+      "MI_StreetSign_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_CTY_StreetSign_C01_N1",
+    "name": "SM_CTY_StreetSign_C01_N1",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extent": [
+      12.5,
+      0.25,
+      17.5
+    ],
+    "size": [
+      25.0,
+      0.5,
+      35.0
+    ],
+    "materials": [
+      "MI_StreetSign_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_CTY_StreetSign_E01_N1",
+    "name": "SM_CTY_StreetSign_E01_N1",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extent": [
+      15.0,
+      0.25,
+      20.0
+    ],
+    "size": [
+      30.0,
+      0.5,
+      40.0
+    ],
+    "materials": [
+      "MI_StreetSign_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_Sign_Parking_A01_N1",
+    "name": "SM_BLDG_Prop_Sign_Parking_A01_N1",
+    "origin": [
+      52.63,
+      0.31,
+      157.27
+    ],
+    "extent": [
+      52.59,
+      9.86,
+      157.27
+    ],
+    "size": [
+      105.18,
+      19.72,
+      314.54
+    ],
+    "materials": [
+      "MI_BLDG_Prop_Sign_Parking_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_Lamp_Wall_A01_N1",
+    "name": "SM_BLDG_Prop_Lamp_Wall_A01_N1",
+    "origin": [
+      0.0,
+      35.79,
+      0.92
+    ],
+    "extent": [
+      21.1,
+      35.79,
+      37.3
+    ],
+    "size": [
+      42.2,
+      71.58,
+      74.6
+    ],
+    "materials": [
+      "MI_BLDG_Prop_Lamp_Wall_A02"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_Lamp_Wall_B01_N1",
+    "name": "SM_BLDG_Prop_Lamp_Wall_B01_N1",
+    "origin": [
+      0.0,
+      17.8,
+      0.0
+    ],
+    "extent": [
+      12.0,
+      17.8,
+      30.0
+    ],
+    "size": [
+      24.0,
+      35.6,
+      60.0
+    ],
+    "materials": [
+      "MI_BLDG_Prop_Lamp_Wall_B02"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_AC_Window_A01_N1",
+    "name": "SM_BLDG_Prop_AC_Window_A01_N1",
+    "origin": [
+      -0.0,
+      0.0,
+      17.6
+    ],
+    "extent": [
+      24.33,
+      31.8,
+      18.05
+    ],
+    "size": [
+      48.65,
+      63.59,
+      36.11
+    ],
+    "materials": [
+      "MI_BLDG_Prop_AC_Window_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_AC_Window_A02_N1",
+    "name": "SM_BLDG_Prop_AC_Window_A02_N1",
+    "origin": [
+      0.0,
+      14.61,
+      18.82
+    ],
+    "extent": [
+      45.13,
+      31.73,
+      18.98
+    ],
+    "size": [
+      90.26,
+      63.46,
+      37.97
+    ],
+    "materials": [
+      "MI_BLDG_Prop_AC_Window_A02"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_FirehoseConn_Outlet_A01_N1",
+    "name": "SM_BLDG_Prop_FirehoseConn_Outlet_A01_N1",
+    "origin": [
+      0.0,
+      11.73,
+      19.12
+    ],
+    "extent": [
+      25.6,
+      11.73,
+      19.12
+    ],
+    "size": [
+      51.2,
+      23.47,
+      38.25
+    ],
+    "materials": [
+      "MI_BLDG_Prop_FirehoseConn_Outlet_A01"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_Fence_ChainLink_A01_N1",
+    "name": "SM_Fence_ChainLink_A01_N1",
+    "origin": [
+      198.68,
+      -0.21,
+      72.11
+    ],
+    "extent": [
+      206.03,
+      6.04,
+      72.12
+    ],
+    "size": [
+      412.06,
+      12.09,
+      144.24
+    ],
+    "materials": [
+      "MI_Fence_ChainLink_A02"
+    ]
+  },
+  {
+    "path": "/Game/Deko_MatrixDemo/City/Meshes/SM_BLDG_Prop_Clock_Corner_A01_N1",
+    "name": "SM_BLDG_Prop_Clock_Corner_A01_N1",
+    "origin": [
+      41.89,
+      41.89,
+      61.05
+    ],
+    "extent": [
+      82.17,
+      82.17,
+      92.63
+    ],
+    "size": [
+      164.34,
+      164.34,
+      185.25
+    ],
+    "materials": [
+      "MI_BLDG_Prop_Clock_Corner_A01"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle02_Car/Mesh/SM_vehCar_vehicle02_LOD",
+    "name": "SM_vehCar_vehicle02_LOD",
+    "origin": [
+      -2.42,
+      0.0,
+      87.93
+    ],
+    "extent": [
+      239.44,
+      105.5,
+      87.58
+    ],
+    "size": [
+      478.88,
+      211.0,
+      175.16
+    ],
+    "materials": [
+      "MI_vehCar_vehicle02_0",
+      "MI_vehCar_vehicle02_1",
+      "MI_vehCar_vehicle02_2",
+      "MI_vehCar_vehicle02_3",
+      "MI_vehCar_vehicle02_4",
+      "MI_vehCar_vehicle02_5",
+      "MI_vehCar_vehicle02_6",
+      "MI_vehCar_vehicle02_7",
+      "MI_vehCar_vehicle02_8",
+      "MI_vehCar_vehicle02_9",
+      "MI_vehCar_vehicle02_10",
+      "MI_vehCar_vehicle02_11",
+      "MI_vehCar_vehicle02_12",
+      "MI_vehCar_vehicle02_13",
+      "MI_vehCar_vehicle02_14",
+      "MI_vehCar_vehicle02_15",
+      "MI_vehCar_vehicle02_16",
+      "MI_vehCar_vehicle02_17",
+      "MI_vehCar_vehicle02_18",
+      "MI_vehCar_vehicle02_19",
+      "MI_vehCar_vehicle02_20",
+      "MI_vehCar_vehicle02_21"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle03_Car/Mesh/SM_vehCar_vehicle03_LOD",
+    "name": "SM_vehCar_vehicle03_LOD",
+    "origin": [
+      -14.31,
+      0.0,
+      75.28
+    ],
+    "extent": [
+      270.02,
+      109.42,
+      76.99
+    ],
+    "size": [
+      540.04,
+      218.84,
+      153.98
+    ],
+    "materials": [
+      "MI_vehCar_vehicle03_0",
+      "MI_vehCar_vehicle03_1",
+      "MI_vehCar_vehicle03_2",
+      "MI_vehCar_vehicle03_3",
+      "MI_vehCar_vehicle03_4",
+      "MI_vehCar_vehicle03_5",
+      "MI_vehCar_vehicle03_6",
+      "MI_vehCar_vehicle03_7",
+      "MI_vehCar_vehicle03_8",
+      "MI_vehCar_vehicle03_9",
+      "MI_vehCar_vehicle03_10",
+      "MI_vehCar_vehicle03_11",
+      "MI_vehCar_vehicle03_12",
+      "MI_vehCar_vehicle03_13",
+      "MI_vehCar_vehicle03_14",
+      "MI_vehCar_vehicle03_15",
+      "MI_vehCar_vehicle03_16",
+      "MI_vehCar_vehicle03_17",
+      "MI_vehCar_vehicle03_18",
+      "MI_vehCar_vehicle03_19",
+      "MI_vehCar_vehicle03_20"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle05_Car/Mesh/SM_vehCar_vehicle05_LOD",
+    "name": "SM_vehCar_vehicle05_LOD",
+    "origin": [
+      4.09,
+      0.0,
+      85.3
+    ],
+    "extent": [
+      226.23,
+      101.08,
+      85.13
+    ],
+    "size": [
+      452.47,
+      202.15,
+      170.26
+    ],
+    "materials": [
+      "MI_vehCar_vehicle05_0",
+      "MI_vehCar_vehicle05_1",
+      "MI_vehCar_vehicle05_2",
+      "MI_vehCar_vehicle05_3",
+      "MI_vehCar_vehicle05_4",
+      "MI_vehCar_vehicle05_5",
+      "MI_vehCar_vehicle05_6",
+      "MI_vehCar_vehicle05_7",
+      "MI_vehCar_vehicle05_8",
+      "MI_vehCar_vehicle05_9",
+      "MI_vehCar_vehicle05_10",
+      "MI_vehCar_vehicle05_11",
+      "MI_vehCar_vehicle05_12",
+      "MI_vehCar_vehicle05_13",
+      "MI_vehCar_vehicle05_14",
+      "MI_vehCar_vehicle05_15",
+      "MI_vehCar_vehicle05_16",
+      "MI_vehCar_vehicle05_17",
+      "MI_vehCar_vehicle05_18",
+      "MI_vehCar_vehicle05_19",
+      "MI_vehCar_vehicle05_20",
+      "MI_vehCar_vehicle05_21"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle06_Car/Mesh/SM_vehCar_vehicle06_LOD",
+    "name": "SM_vehCar_vehicle06_LOD",
+    "origin": [
+      2.66,
+      -0.0,
+      68.8
+    ],
+    "extent": [
+      218.36,
+      94.15,
+      68.76
+    ],
+    "size": [
+      436.71,
+      188.29,
+      137.52
+    ],
+    "materials": [
+      "MI_vehCar_vehicle06_0",
+      "MI_vehCar_vehicle06_1",
+      "MI_vehCar_vehicle06_2",
+      "MI_vehCar_vehicle06_3",
+      "MI_vehCar_vehicle06_4",
+      "MI_vehCar_vehicle06_5",
+      "MI_vehCar_vehicle06_6",
+      "MI_vehCar_vehicle06_7",
+      "MI_vehCar_vehicle06_8",
+      "MI_vehCar_vehicle06_9",
+      "MI_vehCar_vehicle06_10",
+      "MI_vehCar_vehicle06_11",
+      "MI_vehCar_vehicle06_12",
+      "MI_vehCar_vehicle06_13",
+      "MI_vehCar_vehicle06_14",
+      "MI_vehCar_vehicle06_15",
+      "MI_vehCar_vehicle06_16",
+      "MI_vehCar_vehicle06_17",
+      "MI_vehCar_vehicle06_18",
+      "MI_vehCar_vehicle06_19",
+      "MI_vehCar_vehicle06_20",
+      "MI_vehCar_vehicle06_21"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle12_Car/Mesh/SM_vehCar_vehicle12_LOD",
+    "name": "SM_vehCar_vehicle12_LOD",
+    "origin": [
+      -14.31,
+      0.0,
+      94.69
+    ],
+    "extent": [
+      270.02,
+      109.42,
+      96.4
+    ],
+    "size": [
+      540.04,
+      218.84,
+      192.8
+    ],
+    "materials": [
+      "MI_vehCar_vehicle12_0",
+      "MI_vehCar_vehicle12_1",
+      "MI_vehCar_vehicle12_2",
+      "MI_vehCar_vehicle12_3",
+      "MI_vehCar_vehicle12_4",
+      "MI_vehCar_vehicle12_5",
+      "MI_vehCar_vehicle12_6",
+      "MI_vehCar_vehicle12_7",
+      "MI_vehCar_vehicle12_8",
+      "MI_vehCar_vehicle12_9",
+      "MI_vehCar_vehicle12_10",
+      "MI_vehCar_vehicle12_11",
+      "MI_vehCar_vehicle12_12",
+      "MI_vehCar_vehicle12_13",
+      "MI_vehCar_vehicle12_14",
+      "MI_vehCar_vehicle12_15",
+      "MI_vehCar_vehicle12_16",
+      "MI_vehCar_vehicle12_17",
+      "MI_vehCar_vehicle12_18",
+      "MI_vehCar_vehicle12_19",
+      "MI_vehCar_vehicle12_20",
+      "MI_vehCar_vehicle12_21"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle13_Car/Mesh/SM_vehCar_vehicle13_LOD",
+    "name": "SM_vehCar_vehicle13_LOD",
+    "origin": [
+      -8.35,
+      0.0,
+      90.46
+    ],
+    "extent": [
+      275.99,
+      109.42,
+      92.17
+    ],
+    "size": [
+      551.97,
+      218.84,
+      184.34
+    ],
+    "materials": [
+      "MI_vehCar_vehicle13_0",
+      "MI_vehCar_vehicle13_2",
+      "MI_vehCar_vehicle13_1",
+      "MI_vehCar_vehicle13_23",
+      "MI_vehCar_vehicle13_19",
+      "MI_vehCar_vehicle13_20",
+      "MI_vehCar_vehicle13_18",
+      "MI_vehCar_vehicle13_22",
+      "MI_vehCar_vehicle13_21",
+      "MI_vehCar_vehicle13_12",
+      "MI_vehCar_vehicle13_13",
+      "MI_vehCar_vehicle13_5",
+      "MI_vehCar_vehicle13_7",
+      "MI_vehCar_vehicle13_3",
+      "MI_vehCar_vehicle13_6",
+      "MI_vehCar_vehicle13_10",
+      "MI_vehCar_vehicle13_11",
+      "MI_vehCar_vehicle13_8",
+      "MI_vehCar_vehicle13_9",
+      "MI_vehCar_vehicle13_14",
+      "MI_vehCar_vehicle13_15",
+      "MI_vehCar_vehicle13_16",
+      "MI_vehCar_vehicle13_17"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle01_Van/Mesh/SM_vehVan_vehicle01_LOD",
+    "name": "SM_vehVan_vehicle01_LOD",
+    "origin": [
+      -2.38,
+      0.0,
+      93.3
+    ],
+    "extent": [
+      239.54,
+      110.87,
+      92.61
+    ],
+    "size": [
+      479.08,
+      221.74,
+      185.22
+    ],
+    "materials": [
+      "MI_vehVan_vehicle01_0",
+      "MI_vehVan_vehicle01_1",
+      "MI_vehVan_vehicle01_2",
+      "MI_vehVan_vehicle01_3",
+      "MI_vehVan_vehicle01_4",
+      "MI_vehVan_vehicle01_5",
+      "MI_vehVan_vehicle01_6",
+      "MI_vehVan_vehicle01_7",
+      "MI_vehVan_vehicle01_8",
+      "MI_vehVan_vehicle01_9",
+      "MI_vehVan_vehicle01_10",
+      "MI_vehVan_vehicle01_11",
+      "MI_vehVan_vehicle01_12",
+      "MI_vehVan_vehicle01_13",
+      "MI_vehVan_vehicle01_14",
+      "MI_vehVan_vehicle01_15",
+      "MI_vehVan_vehicle01_16",
+      "MI_vehVan_vehicle01_17",
+      "MI_vehVan_vehicle01_18",
+      "MI_vehVan_vehicle01_19",
+      "MI_vehVan_vehicle01_20",
+      "MI_vehVan_vehicle01_21",
+      "MI_vehVan_vehicle01_22"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle09_Van/Mesh/SM_vehVan_vehicle09_LOD",
+    "name": "SM_vehVan_vehicle09_LOD",
+    "origin": [
+      0.04,
+      0.0,
+      127.42
+    ],
+    "extent": [
+      319.6,
+      127.36,
+      127.03
+    ],
+    "size": [
+      639.2,
+      254.72,
+      254.06
+    ],
+    "materials": [
+      "MI_vehVan_vehicle09_0",
+      "MI_vehVan_vehicle09_1",
+      "MI_vehVan_vehicle09_2",
+      "MI_vehVan_vehicle09_3",
+      "MI_vehVan_vehicle09_4",
+      "MI_vehVan_vehicle09_5",
+      "MI_vehVan_vehicle09_6",
+      "MI_vehVan_vehicle09_7",
+      "MI_vehVan_vehicle09_9",
+      "MI_vehVan_vehicle09_10",
+      "MI_vehVan_vehicle09_11",
+      "MI_vehVan_vehicle09_12",
+      "MI_vehVan_vehicle09_13",
+      "MI_vehVan_vehicle09_14",
+      "MI_vehVan_vehicle09_15",
+      "MI_vehVan_vehicle09_16",
+      "MI_vehVan_vehicle09_17",
+      "MI_vehVan_vehicle09_18",
+      "MI_vehVan_vehicle09_19",
+      "MI_vehVan_vehicle09_20",
+      "MI_vehVan_vehicle09_21",
+      "MI_vehVan_vehicle09_22"
+    ]
+  },
+  {
+    "path": "/Game/CitySampleVehicles/vehicle10_Bus/Mesh/SM_vehBus_vehicle10_LOD",
+    "name": "SM_vehBus_vehicle10_LOD",
+    "origin": [
+      -0.2,
+      0.0,
+      152.44
+    ],
+    "extent": [
+      566.73,
+      156.87,
+      152.24
+    ],
+    "size": [
+      1133.45,
+      313.74,
+      304.49
+    ],
+    "materials": [
+      "MI_vehbus_vehicle10_0",
+      "MI_vehbus_vehicle10_1",
+      "MI_vehbus_vehicle10_2",
+      "MI_vehbus_vehicle10_3",
+      "MI_vehbus_vehicle10_4",
+      "MI_vehbus_vehicle10_5",
+      "MI_vehbus_vehicle10_6",
+      "MI_vehbus_vehicle10_7",
+      "MI_vehbus_vehicle10_8",
+      "MI_vehbus_vehicle10_9",
+      "MI_vehbus_vehicle10_10",
+      "MI_vehbus_vehicle10_11",
+      "MI_vehbus_vehicle10_12",
+      "MI_vehbus_vehicle10_13",
+      "MI_vehbus_vehicle10_14",
+      "MI_vehbus_vehicle10_15",
+      "MI_vehbus_vehicle10_16",
+      "MI_vehbus_vehicle10_17",
+      "MI_vehbus_vehicle10_18",
+      "MI_vehbus_vehicle10_19",
+      "MI_vehbus_vehicle10_20",
+      "MI_vehbus_vehicle10_21",
+      "MI_vehbus_vehicle10_22"
+    ]
+  }
+]

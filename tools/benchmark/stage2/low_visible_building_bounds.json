@@ -1,0 +1,206 @@
+[
+  {
+    "key": "Low_SFD_Long",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Low_SFD_Long_N1",
+    "main_bounds": {
+      "min_cm": [
+        -9226.04,
+        -1388.92,
+        548.4
+      ],
+      "max_cm": [
+        9226.04,
+        1388.92,
+        1722.71
+      ],
+      "size_cm": [
+        18452.09,
+        2777.83,
+        1174.31
+      ],
+      "components": 13,
+      "instances": 265
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Low_SFD_Long_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -9226.04,
+        -1388.92,
+        -11.5
+      ],
+      "max_cm": [
+        9226.04,
+        1388.92,
+        554.36
+      ],
+      "size_cm": [
+        18452.09,
+        2777.83,
+        565.86
+      ],
+      "components": 9,
+      "instances": 88
+    }
+  },
+  {
+    "key": "Hero_CHH",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_CHH_N1",
+    "main_bounds": {
+      "min_cm": [
+        -2605.53,
+        -3261.26,
+        0.0
+      ],
+      "max_cm": [
+        2605.53,
+        3261.26,
+        12775.01
+      ],
+      "size_cm": [
+        5211.06,
+        6522.52,
+        12775.01
+      ],
+      "components": 25,
+      "instances": 2751
+    }
+  },
+  {
+    "key": "NYAA",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAA_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1706.81,
+        -422.06,
+        0.0
+      ],
+      "max_cm": [
+        1706.81,
+        422.06,
+        1974.96
+      ],
+      "size_cm": [
+        3413.61,
+        844.11,
+        1974.96
+      ],
+      "components": 62,
+      "instances": 213
+    }
+  },
+  {
+    "key": "NYAB",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAB_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1707.82,
+        -414.12,
+        0.0
+      ],
+      "max_cm": [
+        1707.82,
+        414.13,
+        2134.03
+      ],
+      "size_cm": [
+        3415.65,
+        828.25,
+        2134.03
+      ],
+      "components": 52,
+      "instances": 250
+    }
+  },
+  {
+    "key": "NYAC",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAC_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1708.33,
+        -443.23,
+        2.7
+      ],
+      "max_cm": [
+        1708.33,
+        443.23,
+        2140.31
+      ],
+      "size_cm": [
+        3416.67,
+        886.46,
+        2137.62
+      ],
+      "components": 48,
+      "instances": 249
+    }
+  },
+  {
+    "key": "NYAD",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAD_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1708.33,
+        -452.55,
+        0.0
+      ],
+      "max_cm": [
+        1708.33,
+        452.55,
+        1974.96
+      ],
+      "size_cm": [
+        3416.67,
+        905.11,
+        1974.96
+      ],
+      "components": 45,
+      "instances": 209
+    }
+  },
+  {
+    "key": "NYAE",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAE_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1703.01,
+        -461.51,
+        0.0
+      ],
+      "max_cm": [
+        1703.01,
+        461.97,
+        2109.58
+      ],
+      "size_cm": [
+        3406.02,
+        923.48,
+        2109.58
+      ],
+      "components": 52,
+      "instances": 250
+    }
+  },
+  {
+    "key": "NYAF",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAF_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1701.56,
+        -531.62,
+        -0.0
+      ],
+      "max_cm": [
+        1701.56,
+        531.62,
+        2355.43
+      ],
+      "size_cm": [
+        3403.12,
+        1063.23,
+        2355.43
+      ],
+      "components": 91,
+      "instances": 337
+    }
+  }
+]

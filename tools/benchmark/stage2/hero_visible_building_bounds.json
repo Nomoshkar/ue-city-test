@@ -1,0 +1,240 @@
+[
+  {
+    "key": "CHC_BlockThree",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_CHC_BlockThreeBuilding_A01_N1",
+    "main_bounds": {
+      "min_cm": [
+        -4280.2,
+        -5033.23,
+        474.41
+      ],
+      "max_cm": [
+        6649.13,
+        6463.82,
+        14216.11
+      ],
+      "size_cm": [
+        10929.34,
+        11497.06,
+        13741.7
+      ],
+      "components": 128,
+      "instances": 2831
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_CHC_BlockThreeBuilding_A01_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -3123.41,
+        -4985.24,
+        -0.98
+      ],
+      "max_cm": [
+        5000.51,
+        5212.37,
+        1325.02
+      ],
+      "size_cm": [
+        8123.92,
+        10197.61,
+        1325.99
+      ],
+      "components": 10,
+      "instances": 121
+    }
+  },
+  {
+    "key": "CHG_Long",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Mid_CHG_Long_A01_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1561.89,
+        -10717.38,
+        0.65
+      ],
+      "max_cm": [
+        1562.12,
+        10813.03,
+        10975.67
+      ],
+      "size_cm": [
+        3124.01,
+        21530.41,
+        10975.02
+      ],
+      "components": 56,
+      "instances": 2906
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Mid_CHG_Long_A01_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -1377.93,
+        -10447.56,
+        -0.0
+      ],
+      "max_cm": [
+        1477.93,
+        10888.36,
+        750.67
+      ],
+      "size_cm": [
+        2855.86,
+        21335.92,
+        750.67
+      ],
+      "components": 15,
+      "instances": 92
+    }
+  },
+  {
+    "key": "NYG_Square",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_NYG_Modern_Square_A01_N1",
+    "main_bounds": {
+      "min_cm": [
+        -3180.94,
+        -2780.94,
+        600.0
+      ],
+      "max_cm": [
+        3180.94,
+        2780.94,
+        6073.08
+      ],
+      "size_cm": [
+        6361.88,
+        5561.88,
+        5473.08
+      ],
+      "components": 19,
+      "instances": 1785
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_NYG_Modern_Square_A01_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -3157.23,
+        -2757.23,
+        -0.0
+      ],
+      "max_cm": [
+        3157.23,
+        2757.23,
+        1550.0
+      ],
+      "size_cm": [
+        6314.46,
+        5514.46,
+        1550.0
+      ],
+      "components": 5,
+      "instances": 42
+    }
+  },
+  {
+    "key": "NYG_Modern",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Mid_NYG_Modern_A01_N1",
+    "main_bounds": {
+      "min_cm": [
+        -2922.43,
+        -3361.27,
+        -0.0
+      ],
+      "max_cm": [
+        2922.45,
+        3361.27,
+        15224.91
+      ],
+      "size_cm": [
+        5844.88,
+        6722.55,
+        15224.91
+      ],
+      "components": 23,
+      "instances": 3514
+    }
+  },
+  {
+    "key": "SFE_C01",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Mid_SFE_C01_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1314.24,
+        -5178.96,
+        1100.0
+      ],
+      "max_cm": [
+        6478.12,
+        243.1,
+        24650.0
+      ],
+      "size_cm": [
+        7792.36,
+        5422.06,
+        23550.0
+      ],
+      "components": 19,
+      "instances": 5342
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Mid_SFE_C01_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -1317.33,
+        -5182.04,
+        49.99
+      ],
+      "max_cm": [
+        6481.2,
+        291.07,
+        1100.0
+      ],
+      "size_cm": [
+        7798.53,
+        5473.11,
+        1050.01
+      ],
+      "components": 15,
+      "instances": 72
+    }
+  },
+  {
+    "key": "Tower_CHE",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Tower_CHE_B01_N1",
+    "main_bounds": {
+      "min_cm": [
+        -3191.71,
+        -3470.05,
+        549.09
+      ],
+      "max_cm": [
+        3081.86,
+        3470.05,
+        28620.23
+      ],
+      "size_cm": [
+        6273.57,
+        6940.09,
+        28071.14
+      ],
+      "components": 9,
+      "instances": 2121
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Hero_Bldg/LevelInstance/BPP_Bldg_Hero_Tower_CHE_B01_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -2570.05,
+        -3470.05,
+        -10.81
+      ],
+      "max_cm": [
+        2570.05,
+        3470.05,
+        550.73
+      ],
+      "size_cm": [
+        5140.1,
+        6940.09,
+        561.54
+      ],
+      "components": 3,
+      "instances": 48
+    }
+  }
+]

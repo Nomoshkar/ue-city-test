@@ -1,0 +1,260 @@
+[
+  {
+    "key": "CHB",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHB_Ref_A1_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1806.38,
+        -1334.32,
+        374.99
+      ],
+      "max_cm": [
+        1793.4,
+        1333.58,
+        12043.17
+      ],
+      "size_cm": [
+        3599.78,
+        2667.91,
+        11668.18
+      ],
+      "components": 79,
+      "instances": 1526
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHB_Ref_A1_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -1745.62,
+        -1298.74,
+        -0.12
+      ],
+      "max_cm": [
+        1783.29,
+        1286.62,
+        975.0
+      ],
+      "size_cm": [
+        3528.9,
+        2585.36,
+        975.12
+      ],
+      "components": 11,
+      "instances": 33
+    }
+  },
+  {
+    "key": "CHD",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHD_Ref_A1_N1",
+    "main_bounds": {
+      "min_cm": [
+        -4499.8,
+        -5661.67,
+        800.0
+      ],
+      "max_cm": [
+        4424.17,
+        5737.29,
+        6200.0
+      ],
+      "size_cm": [
+        8923.96,
+        11398.96,
+        5400.0
+      ],
+      "components": 31,
+      "instances": 612
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHD_Ref_A1_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -4575.81,
+        -5737.69,
+        0.0
+      ],
+      "max_cm": [
+        4500.18,
+        5813.31,
+        800.0
+      ],
+      "size_cm": [
+        9076.0,
+        11551.0,
+        800.0
+      ],
+      "components": 7,
+      "instances": 52
+    }
+  },
+  {
+    "key": "CHI",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHI_Ref_A1_N1",
+    "main_bounds": {
+      "min_cm": [
+        -2930.85,
+        -2269.06,
+        350.28
+      ],
+      "max_cm": [
+        2930.85,
+        2269.06,
+        6386.92
+      ],
+      "size_cm": [
+        5861.71,
+        4538.12,
+        6036.64
+      ],
+      "components": 90,
+      "instances": 568
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHI_Ref_A1l_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -2760.42,
+        -2098.77,
+        0.24
+      ],
+      "max_cm": [
+        2766.4,
+        2222.36,
+        775.28
+      ],
+      "size_cm": [
+        5526.82,
+        4321.14,
+        775.05
+      ],
+      "components": 18,
+      "instances": 49
+    }
+  },
+  {
+    "key": "SFA",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_SFA_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -1542.53,
+        -4942.15,
+        1274.99
+      ],
+      "max_cm": [
+        2176.02,
+        4942.1,
+        5450.0
+      ],
+      "size_cm": [
+        3718.55,
+        9884.25,
+        4175.01
+      ],
+      "components": 41,
+      "instances": 417
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_SFA_Ref_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -1583.38,
+        -4982.32,
+        -0.01
+      ],
+      "max_cm": [
+        2216.87,
+        4982.27,
+        1275.03
+      ],
+      "size_cm": [
+        3800.25,
+        9964.59,
+        1275.04
+      ],
+      "components": 5,
+      "instances": 52
+    }
+  },
+  {
+    "key": "SFB",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_SFB_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -4398.52,
+        -5939.56,
+        900.21
+      ],
+      "max_cm": [
+        4398.52,
+        5939.56,
+        10326.54
+      ],
+      "size_cm": [
+        8797.04,
+        11879.12,
+        9426.33
+      ],
+      "components": 71,
+      "instances": 748
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_SFB_Ref_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -4919.47,
+        -5921.16,
+        -0.0
+      ],
+      "max_cm": [
+        4919.47,
+        5921.16,
+        903.31
+      ],
+      "size_cm": [
+        9838.95,
+        11842.32,
+        903.31
+      ],
+      "components": 11,
+      "instances": 74
+    }
+  },
+  {
+    "key": "SFC",
+    "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_SFC_Ref_N1",
+    "main_bounds": {
+      "min_cm": [
+        -236.83,
+        -5581.04,
+        550.0
+      ],
+      "max_cm": [
+        5182.77,
+        -257.31,
+        17550.0
+      ],
+      "size_cm": [
+        5419.6,
+        5323.73,
+        17000.0
+      ],
+      "components": 20,
+      "instances": 6220
+    },
+    "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_SFC_Ref_Level01_N1",
+    "base_bounds": {
+      "min_cm": [
+        -237.47,
+        -5719.64,
+        50.0
+      ],
+      "max_cm": [
+        5182.96,
+        -118.7,
+        550.0
+      ],
+      "size_cm": [
+        5420.43,
+        5600.95,
+        500.0
+      ],
+      "components": 8,
+      "instances": 117
+    }
+  }
+]

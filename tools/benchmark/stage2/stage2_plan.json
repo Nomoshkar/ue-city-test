@@ -1,0 +1,748 @@
+{
+ "buildings": [
+  {
+   "label": "ST2_Low_NW_S_01",
+   "key": "NYAD",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAD_Ref_N1",
+   "base": null,
+   "loc": [
+    -3656.54,
+    2437.55,
+    15.0
+   ],
+   "yaw": 180.0,
+   "scale": [
+    0.97846,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -5328.1,
+    1985.0,
+    15.0
+   ],
+   "aabb_max": [
+    -1985.0,
+    2890.1,
+    1990.0
+   ],
+   "front": 1985.0,
+   "along": -3656.5
+  },
+  {
+   "label": "ST2_Low_NW_S_02",
+   "key": "NYAB",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAB_Ref_N1",
+   "base": null,
+   "loc": [
+    -6999.12,
+    2371.13,
+    15.0
+   ],
+   "yaw": 180.0,
+   "scale": [
+    0.97846,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -8670.2,
+    1957.0,
+    15.0
+   ],
+   "aabb_max": [
+    -5328.1,
+    2785.2,
+    2149.0
+   ],
+   "front": 1957.0,
+   "along": -6999.1
+  },
+  {
+   "label": "ST2_Low_NW_S_03",
+   "key": "NYAF",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAF_Ref_N1",
+   "base": null,
+   "loc": [
+    -10335.08,
+    2506.62,
+    15.0
+   ],
+   "yaw": 180.0,
+   "scale": [
+    0.97846,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -12000.0,
+    1975.0,
+    15.0
+   ],
+   "aabb_max": [
+    -8670.2,
+    3038.2,
+    2370.4
+   ],
+   "front": 1975.0,
+   "along": -10335.1
+  },
+  {
+   "label": "ST2_Low_NW_E_01",
+   "key": "NYAC",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAC_Ref_N1",
+   "base": null,
+   "loc": [
+    -2428.23,
+    4410.36,
+    12.3
+   ],
+   "yaw": 270.0,
+   "scale": [
+    0.88997,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -2871.5,
+    2890.0,
+    15.0
+   ],
+   "aabb_max": [
+    -1985.0,
+    5930.7,
+    2152.6
+   ],
+   "front": -1985.0,
+   "along": 4410.4
+  },
+  {
+   "label": "ST2_Low_NW_E_02",
+   "key": "NYAE",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAE_Ref_N1",
+   "base": null,
+   "loc": [
+    -2424.97,
+    7446.35,
+    15.0
+   ],
+   "yaw": 270.0,
+   "scale": [
+    0.88997,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -2886.5,
+    5930.7,
+    15.0
+   ],
+   "aabb_max": [
+    -1963.0,
+    8962.0,
+    2124.6
+   ],
+   "front": -1963.0,
+   "along": 7446.4
+  },
+  {
+   "label": "ST2_Low_NW_E_03",
+   "key": "NYAA",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAA_Ref_N1",
+   "base": null,
+   "loc": [
+    -2399.06,
+    10480.99,
+    15.0
+   ],
+   "yaw": 270.0,
+   "scale": [
+    0.88997,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -2821.1,
+    8962.0,
+    15.0
+   ],
+   "aabb_max": [
+    -1977.0,
+    12000.0,
+    1990.0
+   ],
+   "front": -1977.0,
+   "along": 10481.0
+  },
+  {
+   "label": "ST2_Low_SE_N_01",
+   "key": "NYAF",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAF_Ref_N1",
+   "base": null,
+   "loc": [
+    3649.92,
+    -2516.62,
+    15.0
+   ],
+   "yaw": 0.0,
+   "scale": [
+    0.97846,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    1985.0,
+    -3048.2,
+    15.0
+   ],
+   "aabb_max": [
+    5314.8,
+    -1985.0,
+    2370.4
+   ],
+   "front": -1985.0,
+   "along": 3649.9
+  },
+  {
+   "label": "ST2_Low_SE_N_02",
+   "key": "NYAD",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAD_Ref_N1",
+   "base": null,
+   "loc": [
+    6986.37,
+    -2411.55,
+    15.0
+   ],
+   "yaw": 0.0,
+   "scale": [
+    0.97846,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    5314.8,
+    -2864.1,
+    15.0
+   ],
+   "aabb_max": [
+    8657.9,
+    -1959.0,
+    1990.0
+   ],
+   "front": -1959.0,
+   "along": 6986.4
+  },
+  {
+   "label": "ST2_Low_SE_N_03",
+   "key": "NYAB",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAB_Ref_N1",
+   "base": null,
+   "loc": [
+    10328.96,
+    -2390.13,
+    15.0
+   ],
+   "yaw": 0.0,
+   "scale": [
+    0.97846,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    8657.9,
+    -2804.2,
+    15.0
+   ],
+   "aabb_max": [
+    12000.0,
+    -1976.0,
+    2149.0
+   ],
+   "front": -1976.0,
+   "along": 10329.0
+  },
+  {
+   "label": "ST2_Low_SE_W_01",
+   "key": "NYAB",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAB_Ref_N1",
+   "base": null,
+   "loc": [
+    2399.13,
+    -4410.04,
+    15.0
+   ],
+   "yaw": 90.0,
+   "scale": [
+    0.89005,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    1985.0,
+    -5930.1,
+    15.0
+   ],
+   "aabb_max": [
+    2813.2,
+    -2890.0,
+    2149.0
+   ],
+   "front": 1985.0,
+   "along": -4410.0
+  },
+  {
+   "label": "ST2_Low_SE_W_02",
+   "key": "NYAC",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAC_Ref_N1",
+   "base": null,
+   "loc": [
+    2404.23,
+    -7450.57,
+    12.3
+   ],
+   "yaw": 90.0,
+   "scale": [
+    0.89005,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    1961.0,
+    -8971.1,
+    15.0
+   ],
+   "aabb_max": [
+    2847.5,
+    -5930.1,
+    2152.6
+   ],
+   "front": 1961.0,
+   "along": -7450.6
+  },
+  {
+   "label": "ST2_Low_SE_W_03",
+   "key": "NYAF",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAF_Ref_N1",
+   "base": null,
+   "loc": [
+    2509.62,
+    -10485.53,
+    15.0
+   ],
+   "yaw": 90.0,
+   "scale": [
+    0.89005,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    1978.0,
+    -12000.0,
+    15.0
+   ],
+   "aabb_max": [
+    3041.2,
+    -8971.1,
+    2370.4
+   ],
+   "front": 1978.0,
+   "along": -10485.5
+  },
+  {
+   "label": "ST2_Low_SW_N_01",
+   "key": "NYAA",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAA_Ref_N1",
+   "base": null,
+   "loc": [
+    -4500.67,
+    -2407.06,
+    15.0
+   ],
+   "yaw": 0.0,
+   "scale": [
+    0.87922,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -6001.3,
+    -2829.1,
+    15.0
+   ],
+   "aabb_max": [
+    -3000.0,
+    -1985.0,
+    1990.0
+   ],
+   "front": -1985.0,
+   "along": -4500.7
+  },
+  {
+   "label": "ST2_Low_SW_N_02",
+   "key": "NYAE",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAE_Ref_N1",
+   "base": null,
+   "loc": [
+    -7498.66,
+    -2426.97,
+    15.0
+   ],
+   "yaw": 0.0,
+   "scale": [
+    0.87922,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -8996.0,
+    -2888.5,
+    15.0
+   ],
+   "aabb_max": [
+    -6001.3,
+    -1965.0,
+    2124.6
+   ],
+   "front": -1965.0,
+   "along": -7498.7
+  },
+  {
+   "label": "ST2_Low_SW_N_03",
+   "key": "NYAC",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAC_Ref_N1",
+   "base": null,
+   "loc": [
+    -10498.0,
+    -2420.23,
+    12.3
+   ],
+   "yaw": 0.0,
+   "scale": [
+    0.87922,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -12000.0,
+    -2863.5,
+    15.0
+   ],
+   "aabb_max": [
+    -8996.0,
+    -1977.0,
+    2152.6
+   ],
+   "front": -1977.0,
+   "along": -10498.0
+  },
+  {
+   "label": "ST2_Low_SW_E_01",
+   "key": "NYAD",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAD_Ref_N1",
+   "base": null,
+   "loc": [
+    -2437.55,
+    -4502.13,
+    15.0
+   ],
+   "yaw": 270.0,
+   "scale": [
+    0.8793,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -2890.1,
+    -6004.3,
+    15.0
+   ],
+   "aabb_max": [
+    -1985.0,
+    -3000.0,
+    1990.0
+   ],
+   "front": -1985.0,
+   "along": -4502.1
+  },
+  {
+   "label": "ST2_Low_SW_E_02",
+   "key": "NYAB",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAB_Ref_N1",
+   "base": null,
+   "loc": [
+    -2381.13,
+    -7505.95,
+    15.0
+   ],
+   "yaw": 270.0,
+   "scale": [
+    0.8793,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -2795.2,
+    -9007.6,
+    15.0
+   ],
+   "aabb_max": [
+    -1967.0,
+    -6004.3,
+    2149.0
+   ],
+   "front": -1967.0,
+   "along": -7506.0
+  },
+  {
+   "label": "ST2_Low_SW_E_03",
+   "key": "NYAF",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAF_Ref_N1",
+   "base": null,
+   "loc": [
+    -2510.62,
+    -10503.82,
+    15.0
+   ],
+   "yaw": 270.0,
+   "scale": [
+    0.8793,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -3042.2,
+    -12000.0,
+    15.0
+   ],
+   "aabb_max": [
+    -1979.0,
+    -9007.6,
+    2370.4
+   ],
+   "front": -1979.0,
+   "along": -10503.8
+  },
+  {
+   "label": "ST2_Low_NE_S_01",
+   "key": "NYAC",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAC_Ref_N1",
+   "base": null,
+   "loc": [
+    7497.09,
+    2428.23,
+    12.3
+   ],
+   "yaw": 180.0,
+   "scale": [
+    0.88045,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    5993.0,
+    1985.0,
+    15.0
+   ],
+   "aabb_max": [
+    9001.2,
+    2871.5,
+    2152.6
+   ],
+   "front": 1985.0,
+   "along": 7497.1
+  },
+  {
+   "label": "ST2_Low_NE_S_02",
+   "key": "NYAE",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYAE_Ref_N1",
+   "base": null,
+   "loc": [
+    10500.59,
+    2422.97,
+    15.0
+   ],
+   "yaw": 180.0,
+   "scale": [
+    0.88045,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    9001.2,
+    1961.0,
+    15.0
+   ],
+   "aabb_max": [
+    12000.0,
+    2884.5,
+    2124.6
+   ],
+   "front": 1961.0,
+   "along": 10500.6
+  }
+ ],
+ "talls": [
+  {
+   "label": "ST2_Tall_NW_NYH",
+   "key": "NYH",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYH_Ref_N1",
+   "base": null,
+   "loc": [
+    -4500.0,
+    5200.0,
+    15.0
+   ],
+   "yaw": 90.0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -5808.0,
+    3104.5,
+    15.0
+   ],
+   "aabb_max": [
+    -3192.0,
+    7295.5,
+    4899.4
+   ]
+  },
+  {
+   "label": "ST2_Tall_NE_CHI",
+   "key": "CHI",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHI_Ref_A1_N1",
+   "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHI_Ref_A1l_Level01_N1",
+   "loc": [
+    9000.0,
+    7000.0,
+    14.76
+   ],
+   "yaw": 0.0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    6069.1,
+    4730.9,
+    15.0
+   ],
+   "aabb_max": [
+    11930.9,
+    9269.1,
+    6401.7
+   ]
+  },
+  {
+   "label": "ST2_Tall_SE_CHI",
+   "key": "CHI",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHI_Ref_A1_N1",
+   "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHI_Ref_A1l_Level01_N1",
+   "loc": [
+    5400.0,
+    -6500.0,
+    14.76
+   ],
+   "yaw": 90.0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    3130.9,
+    -9430.9,
+    15.0
+   ],
+   "aabb_max": [
+    7669.1,
+    -3569.2,
+    6401.7
+   ]
+  },
+  {
+   "label": "ST2_Tall_SE_CHB",
+   "key": "CHB",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHB_Ref_A1_N1",
+   "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHB_Ref_A1_Level01_N1",
+   "loc": [
+    10200.0,
+    -5000.0,
+    15.12
+   ],
+   "yaw": 0.0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    8393.6,
+    -6334.3,
+    15.0
+   ],
+   "aabb_max": [
+    11993.4,
+    -3666.4,
+    12058.3
+   ]
+  },
+  {
+   "label": "ST2_Tall_SW_NYH",
+   "key": "NYH",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_NYH_Ref_N1",
+   "base": null,
+   "loc": [
+    -5500.0,
+    -6500.0,
+    15.0
+   ],
+   "yaw": 180.0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -7595.5,
+    -7808.0,
+    15.0
+   ],
+   "aabb_max": [
+    -3404.5,
+    -5192.0,
+    4899.4
+   ]
+  },
+  {
+   "label": "ST2_Tall_SW_CHB",
+   "key": "CHB",
+   "main": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHB_Ref_A1_N1",
+   "base": "/Game/CitySampleBuildings/Building/Library/Kit_Ref_Bldg/LevelInstance/BPP_CHB_Ref_A1_Level01_N1",
+   "loc": [
+    -9800.0,
+    -4800.0,
+    15.12
+   ],
+   "yaw": 90.0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "aabb_min": [
+    -11133.6,
+    -6606.4,
+    15.0
+   ],
+   "aabb_max": [
+    -8465.7,
+    -3006.6,
+    12058.3
+   ]
+  }
+ ]
+}
