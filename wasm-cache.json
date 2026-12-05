@@ -1,0 +1,67 @@
+[
+ {
+  "url": "CitySandbox/Binaries/Wasm/UnrealGame-Wasm-Shipping.js",
+  "size": 257852,
+  "sha1": "741c88e727c0bd5e4a799b069357d8478b7df7be",
+  "br": 51022
+ },
+ {
+  "url": "CitySandbox/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm",
+  "size": 144709736,
+  "sha1": "f6f6617a6c45b0ce83847b5925fdc3c7944ebc8f",
+  "br": 26634147,
+  "code": "38b5ec7cc51887c0b63984e1bf9d6e4bc22fbab6",
+  "parts": [
+   {
+    "url": "CitySandbox/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm.part0",
+    "sha1": "723fa375151eb642c67792b4527bd97dd5a1f47e"
+   },
+   {
+    "url": "CitySandbox/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm.part1",
+    "sha1": "bd5898149b19656d3cb59cf3370d49d5bceef2a7"
+   }
+  ]
+ },
+ {
+  "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.pak",
+  "size": 9259116,
+  "sha1": "fce17c81d2acc5dfb999edb801a003c72f03e8d8",
+  "br": 0
+ },
+ {
+  "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.ucas",
+  "size": 27474688,
+  "sha1": "cedde0c5a0e8ec7c1c07c0d335ebc64a6cdf1828",
+  "br": 0
+ },
+ {
+  "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.utoc",
+  "size": 113846,
+  "sha1": "392f00be8070d86705f9c3f3664bc923222e76a7",
+  "br": 60092
+ },
+ {
+  "url": "CitySandbox/Content/Paks/global.ucas",
+  "size": 16,
+  "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+  "br": 0
+ },
+ {
+  "url": "CitySandbox/Content/Paks/global.utoc",
+  "size": 206,
+  "sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+  "br": 0
+ },
+ {
+  "url": "Engine/Config/StagedBuild_CitySandbox.ini",
+  "size": 3,
+  "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+  "br": 0
+ },
+ {
+  "url": "Engine/Content/Renderer/TessellationTable.bin",
+  "size": 259568,
+  "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+  "br": 100032
+ }
+]

@@ -1,0 +1,9 @@
+[
+  {"path": "/CitySandbox/Content/Paks/CitySandbox-Wasm.pak", "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.pak", "size": 9259116, "sha1": "fce17c81d2acc5dfb999edb801a003c72f03e8d8"},
+  {"path": "/CitySandbox/Content/Paks/CitySandbox-Wasm.ucas", "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.ucas", "size": 27474688, "sha1": "cedde0c5a0e8ec7c1c07c0d335ebc64a6cdf1828"},
+  {"path": "/CitySandbox/Content/Paks/CitySandbox-Wasm.utoc", "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.utoc", "size": 113846, "sha1": "392f00be8070d86705f9c3f3664bc923222e76a7"},
+  {"path": "/CitySandbox/Content/Paks/global.ucas", "url": "CitySandbox/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/CitySandbox/Content/Paks/global.utoc", "url": "CitySandbox/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
+  {"path": "/Engine/Config/StagedBuild_CitySandbox.ini", "url": "Engine/Config/StagedBuild_CitySandbox.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"}
+]
