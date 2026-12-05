@@ -1,0 +1,14 @@
+[
+  {"path": "/CitySandbox/Content/Paks/CitySandbox-Wasm.pak", "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.pak", "size": 9261190, "sha1": "31f94df67328a9bb8c2c8df0f4378ef8d3de11da"},
+  {"path": "/CitySandbox/Content/Paks/CitySandbox-Wasm.ucas", "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.ucas", "size": 27444608, "sha1": "b5a383d74e3dc95948a57a6ba5d21dab198681b0"},
+  {"path": "/CitySandbox/Content/Paks/CitySandbox-Wasm.utoc", "url": "CitySandbox/Content/Paks/CitySandbox-Wasm.utoc", "size": 116758, "sha1": "312ab3230c89b07b2d9eec637d059f9dce57f8ad"},
+  {"path": "/CitySandbox/Content/Paks/global.ucas", "url": "CitySandbox/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/CitySandbox/Content/Paks/global.utoc", "url": "CitySandbox/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
+  {"path": "/CitySandbox/Content/ShaderArchive-CitySandbox-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "CitySandbox/Content/ShaderArchive-CitySandbox-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1853230, "sha1": "b1921da9b2119befc1a35bb26035cbe553e99f84", "tier": "deferred"},
+  {"path": "/CitySandbox/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "CitySandbox/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5629033, "sha1": "d3f8f0930031b833a2ee6b9a254928a1ae5c0596", "tier": "deferred"},
+  {"path": "/CitySandbox/Content/ShaderTypeInfo-CitySandbox-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "CitySandbox/Content/ShaderTypeInfo-CitySandbox-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 7680, "sha1": "907ad57faecea93ff0e653a5b25f41ddda6c5f7c", "tier": "deferred"},
+  {"path": "/CitySandbox/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "CitySandbox/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 23168, "sha1": "9d98a06d0f460b82dc442454ba5005e530bfe195", "tier": "deferred"},
+  {"path": "/Engine/Config/StagedBuild_CitySandbox.ini", "url": "Engine/Config/StagedBuild_CitySandbox.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 843565, "sha1": "c4a11e5e33c519c9cb995e6c73b54f96c7243ddb", "tier": "deferred"}
+]
