@@ -187,9 +187,9 @@ def make_street():
     cyl(dm, 0, 0, 25, 22, 50, 0)
     cyl(dm, 0, 0, 420, 11, 800, 0)
     # arm (approximate curve with three segments)
-    cyl(dm, 55, 0, 810, 8, 120, 0, rot=(0, 90, 0))
-    cyl(dm, 145, 0, 840, 8, 80, 0, rot=(0, 78, 0))
-    cyl(dm, 230, 0, 860, 8, 100, 0, rot=(0, 68, 0))
+    cyl(dm, 55, 0, 810, 8, 120, 0, rot=(90, 0, 0))
+    cyl(dm, 145, 0, 840, 8, 80, 0, rot=(78, 0, 0))
+    cyl(dm, 230, 0, 860, 8, 100, 0, rot=(68, 0, 0))
     box(dm, 285, 0, 855, 90, 34, 22, 0)
     box(dm, 285, 0, 840, 70, 26, 6, 1)
     finish("SM_Streetlight", dm, [M("M_Metal_Green"), M("M_Lamp_Warm")])
@@ -202,7 +202,7 @@ def make_street():
     box(dm, 0, 585, 560, 38, 40, 130, 0)  # housing
     # lenses on the front (+X) face, red top
     for z, mat in ((600, 1), (560, 2), (520, 3)):
-        cyl(dm, 22, 585, z, 12, 6, mat, rot=(0, 0, 90))
+        cyl(dm, 22, 585, z, 12, 6, mat, rot=(90, 0, 0))
         box(dm, 38, 585, z + 18, 30, 28, 4, 4)  # visor
     box(dm, 0, 585, 634, 44, 48, 8, 4)
     finish("SM_TrafficSignal", dm,
@@ -234,7 +234,7 @@ def make_street():
     cyl(dm, 0, 0, 30, 13, 60, 0)
     cyl(dm, 0, 0, 66, 16, 12, 0)
     sphere(dm, 0, 0, 74, 12, 0)
-    cyl(dm, 0, 0, 38, 7, 34, 0, rot=(0, 90, 0))
+    cyl(dm, 0, 0, 38, 7, 34, 0, rot=(0, 0, 90))
     cyl(dm, 0, 0, 12, 18, 12, 0)
     finish("SM_Hydrant", dm, [M("M_Hydrant_Red"), M("M_Metal_Dark")])
 
@@ -312,7 +312,7 @@ def make_street():
     # Rooftop HVAC
     dm = ue.new_dynamic_mesh()
     box(dm, 0, 0, 40, 160, 90, 80, 0)
-    cyl(dm, 0, -46, 55, 28, 6, 1, rot=(90, 0, 0))
+    cyl(dm, 0, -46, 55, 28, 6, 1, rot=(0, 0, 90))
     box(dm, 0, 0, 82, 150, 80, 6, 0)
     finish("SM_HVAC", dm, [M("M_Metal_Dark"), M("M_Metal_Black")])
 
@@ -398,8 +398,8 @@ def make_road():
     finish("SM_CrosswalkStripe", dm, [M("M_RoadPaint_White")], collision=False)
     dm = ue.new_dynamic_mesh()
     box(dm, 0, 0, 0.6, 300, 60, 1, 0)
-    box(dm, 110, 0, 2.0, 60, 18, 1, 0, rot=(0, 35, 0))
-    box(dm, 110, 0, 2.0, 60, 18, 1, 0, rot=(0, -35, 0))
+    box(dm, 110, 0, 2.0, 60, 18, 1, 0, rot=(0, 0, 35))
+    box(dm, 110, 0, 2.0, 60, 18, 1, 0, rot=(0, 0, -35))
     finish("SM_RoadArrow", dm, [M("M_RoadPaint_White")], collision=False)
     dm = ue.new_dynamic_mesh()
     cyl(dm, 0, 0, 1, 42, 2, 0)
@@ -413,50 +413,330 @@ def make_road():
 
 
 # ---------------------------------------------------------------- vehicles
-def make_car(name, length, width, height, cabin_h, cab_x, cab_len, paint, suv=False, taxi=False, van=False):
+# Car meshes are built from an extruded side silhouette, so the body, roof and
+# wheel arches are one continuous shape instead of stacked boxes.  Rotation
+# helpers below take (pitch, yaw, roll) and always use keyword Rotator
+# construction; the older box()/cyl() helpers disagree on tuple order.
+VEHICLE_MATS = [
+    "M_Paint_Silver",  # 0 paint (overridden per actor)
+    "M_Car_Glass",     # 1 two-sided glass
+    "M_Tire",          # 2 tyre
+    "M_Chrome",        # 3 chrome
+    "M_Headlight",     # 4 headlight
+    "M_Taillight",     # 5 taillight
+    "M_Metal_Black",   # 6 dark trim / grille
+    "M_Paint_White",   # 7 plates / sign face
+]
+
+
+def _ensure_car_materials():
+    path = ue.MAT_ROOT + "/Instances/M_Car_Glass"
+    if not unreal.EditorAssetLibrary.does_asset_exist(path):
+        parent = unreal.EditorAssetLibrary.load_asset(ue.MAT_ROOT + "/M_City_Foliage")
+        ue.create_material_instance(
+            "M_Car_Glass", parent, base_color=(0.012, 0.038, 0.065, 1.0),
+            roughness=0.055, metallic=0.25,
+            folder=ue.MAT_ROOT + "/Instances")
+    mi = unreal.EditorAssetLibrary.load_asset(path)
+    if mi:
+        unreal.MaterialEditingLibrary.set_material_instance_scalar_parameter_value(
+            mi, "Roughness", 0.24)
+        unreal.MaterialEditingLibrary.set_material_instance_scalar_parameter_value(
+            mi, "Metallic", 0.0)
+        unreal.MaterialEditingLibrary.update_material_instance(mi)
+        unreal.EditorAssetLibrary.save_asset(path)
+
+
+def _opts(mat):
+    o = unreal.GeometryScriptPrimitiveOptions()
+    o.set_editor_property("material_id", int(mat))
+    return o
+
+
+def _box(dm, x, y, z, sx, sy, sz, mat=0, pitch=0.0, yaw=0.0, roll=0.0):
+    xf = unreal.Transform(location=unreal.Vector(x, y, z),
+                          rotation=unreal.Rotator(pitch=pitch, yaw=yaw, roll=roll),
+                          scale=unreal.Vector(1, 1, 1))
+    unreal.GeometryScript_Primitives.append_box(
+        dm, _opts(mat), xf, float(sx), float(sy), float(sz), 0, 0, 0,
+        unreal.GeometryScriptPrimitiveOriginMode.CENTER)
+
+
+def _cyl(dm, x, y, z, radius, height, mat=0, pitch=0.0, yaw=0.0, roll=0.0, sides=20):
+    xf = unreal.Transform(location=unreal.Vector(x, y, z),
+                          rotation=unreal.Rotator(pitch=pitch, yaw=yaw, roll=roll),
+                          scale=unreal.Vector(1, 1, 1))
+    unreal.GeometryScript_Primitives.append_cylinder(
+        dm, _opts(mat), xf, float(radius), float(height), int(sides), 0, True,
+        unreal.GeometryScriptPrimitiveOriginMode.CENTER)
+
+
+def _side_poly(dm, points, width, mat=0, y=0.0):
+    """Extrude a closed (x,z) polygon across the car's width.
+
+    append_simple_extrude_polygon recentres the polygon on its own bounds, so
+    pass it centred coordinates and put the profile centre back in the
+    transform. Without this the cabin sinks into the body.
+    """
+    xs = [float(p[0]) for p in points]
+    zs = [float(p[1]) for p in points]
+    cx = (min(xs) + max(xs)) * 0.5
+    cz = (min(zs) + max(zs)) * 0.5
+    xf = unreal.Transform(location=unreal.Vector(cx, y, cz),
+                          rotation=unreal.Rotator(pitch=0.0, yaw=0.0, roll=90.0),
+                          scale=unreal.Vector(1, 1, 1))
+    verts = [unreal.Vector2D(float(px) - cx, float(pz) - cz) for px, pz in points]
+    unreal.GeometryScript_Primitives.append_simple_extrude_polygon(
+        dm, _opts(mat), xf, verts, float(width), 0, True,
+        unreal.GeometryScriptPrimitiveOriginMode.CENTER)
+
+
+def _side_panel(dm, points, y, mat=0, reverse=False):
+    """A filled, zero-thickness side panel (the extruder leaves these open).
+
+    The polygon triangulator also recentres its input, so keep the vertices
+    centred and put their centre back on the transform.
+    """
+    pts = list(points)
+    if reverse:
+        pts = pts[::-1]
+    xs = [float(p[0]) for p in pts]
+    zs = [float(p[1]) for p in pts]
+    cx = (min(xs) + max(xs)) * 0.5
+    cz = (min(zs) + max(zs)) * 0.5
+    verts = [unreal.Vector(float(px) - cx, 0.0, float(pz) - cz) for px, pz in pts]
+    xf = unreal.Transform(location=unreal.Vector(cx, y, cz),
+                          rotation=unreal.Rotator(pitch=0, yaw=0, roll=0),
+                          scale=unreal.Vector(1, 1, 1))
+    unreal.GeometryScript_Primitives.append_triangulated_polygon3d(
+        dm, _opts(mat), xf, verts)
+
+
+def _double_panel(dm, points, half_width, mat=0):
+    """Put a panel on both sides, both windings, so one-sided paint shows."""
+    for sy in (1, -1):
+        y = sy * (half_width + 0.12)
+        _side_panel(dm, points, y, mat, reverse=False)
+        _side_panel(dm, points, sy * (half_width + 0.2), mat, reverse=True)
+
+
+def _side_windows(dm, poly, y, mat=1):
+    """Two stacked glass boxes approximate a trapezoid side window."""
+    bottom = poly[:2]
+    top = poly[2:]
+    z0 = min(p[1] for p in poly)
+    z1 = max(p[1] for p in poly)
+    zm = (z0 + z1) * 0.5
+    bx0 = min(p[0] for p in bottom)
+    bx1 = max(p[0] for p in bottom)
+    tx0 = min(p[0] for p in top)
+    tx1 = max(p[0] for p in top)
+    _box(dm, (bx0 + bx1) * 0.5, y, (z0 + zm) * 0.5,
+         bx1 - bx0, 2.2, zm - z0, mat)
+    _box(dm, (tx0 + tx1) * 0.5, y, (zm + z1) * 0.5,
+         tx1 - tx0, 2.2, z1 - zm, mat)
+
+
+def _sloped_panel(dm, a, b, width, thickness, mat=1):
+    """A thin glass panel across the car, built from its (x,z) cross-section."""
+    ax, az = a
+    bx, bz = b
+    vx, vz = bx - ax, bz - az
+    length = math.hypot(vx, vz)
+    if length < 1e-3:
+        return
+    nx, nz = vz / length * thickness, -vx / length * thickness
+    pts = [(ax, az), (bx, bz), (bx + nx, bz + nz), (ax + nx, az + nz)]
+    area = sum(pts[i][0] * pts[(i + 1) % 4][1] - pts[(i + 1) % 4][0] * pts[i][1]
+               for i in range(4))
+    if area < 0:
+        pts = pts[::-1]
+    _side_poly(dm, pts, width, mat, 0)
+
+
+def _arch(ax, cz, rx, rz, steps=12):
+    return [(ax + rx * math.cos(math.pi - math.pi * i / steps),
+             cz + rz * math.sin(math.pi - math.pi * i / steps))
+            for i in range(steps + 1)]
+
+
+def _arch_band(ax, cz, rx_out, rz_out, rx_in, rz_in, steps=12):
+    outer = _arch(ax, cz, rx_out, rz_out, steps)
+    inner = _arch(ax, cz, rx_in, rz_in, steps)[::-1]
+    return outer + inner
+
+
+def _wheels(dm, width, axle, radius, bottom):
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            cx = sx * axle
+            cy = sy * (width / 2 - 9)
+            _cyl(dm, cx, cy, radius, radius, 25, 2, roll=90, sides=20)
+            _cyl(dm, cx, sy * (width / 2 + 3), radius * 0.58, 2.2, 3, roll=90, sides=20)
+            _cyl(dm, cx, sy * (width / 2 + 4.3), radius * 0.17, 1.2, 6, roll=90, sides=12)
+            # dark arch surround, proud of the painted body side
+            _double_panel(dm, _arch_band(sx * axle, bottom, radius + 19, radius + 25,
+                                         radius + 11, radius + 18),
+                          width / 2 + 0.5, 6)
+
+
+def _lights(dm, length, width, head_z, tail_z, grille_z, bottom):
+    half = length / 2
+    for sy in (-1, 1):
+        _box(dm, half + 1.5, sy * (width / 2 - 34), head_z, 4, 36, 12, 4)
+        _box(dm, -half - 1.5, sy * (width / 2 - 32), tail_z, 4, 32, 12, 5)
+    _box(dm, half + 1, 0, grille_z, 5, width - 74, 17, 6)
+    _box(dm, half + 2.2, 0, grille_z + 7, 2, width - 84, 3, 3)
+    _box(dm, half + 1, 0, bottom + 10, 10, width - 26, 12, 6)
+    _box(dm, -half - 1, 0, bottom + 10, 10, width - 26, 12, 6)
+    _box(dm, half + 2.6, 0, bottom + 17, 2, 30, 9, 7)
+    _box(dm, -half - 2.6, 0, bottom + 17, 2, 30, 9, 7)
+    # exhaust
+    _cyl(dm, -half - 3.5, -width / 2 + 30, bottom + 5, 4.2, 10, 3, pitch=90, sides=12)
+
+
+def _mirrors(dm, length, width, belt):
+    for sy in (-1, 1):
+        _box(dm, length / 2 - 138, sy * (width / 2 + 12), belt + 9, 12, 20, 9, 0)
+        _box(dm, length / 2 - 138, sy * (width / 2 + 3), belt + 5, 5, 14, 4, 6)
+
+
+def _side_details(dm, length, width, belt, bottom):
+    half = length / 2
+    for sy in (-1, 1):
+        # chrome beltline, rocker, shut lines, handles
+        _box(dm, -5, sy * (width / 2 + 0.6), belt - 1, length - 128, 2, 3, 3)
+        _box(dm, 0, sy * (width / 2 - 1.5), bottom + 7, length - 150, 4, 10, 6)
+        for x in (half - 195, half - 265, half - 355):
+            _box(dm, x, sy * (width / 2 + 1.0), bottom + 37, 2, 1.4, 58, 6)
+        for x in (half - 205, half - 330):
+            _box(dm, x, sy * (width / 2 + 2.2), belt - 10, 24, 2.4, 4.5, 3)
+
+
+def _sedan_profile():
+    L, W, bottom, belt, axle, radius = 470.0, 182.0, 17.0, 92.0, 145.0, 34.0
+    half, rx, rz = L / 2, 50.0, 59.0
+    pts = [(-half, bottom), (-axle - rx, bottom)]
+    pts += _arch(-axle, bottom, rx, rz)
+    pts += [(axle - rx, bottom)]
+    pts += _arch(axle, bottom, rx, rz)
+    pts += [(half, bottom), (half, 30), (half - 3, 48), (half - 14, 66),
+            (half - 38, 79), (half - 82, 85), (half - 120, 89), (half - 130, belt),
+            (-half + 130, belt), (-half + 108, 87), (-half + 65, 83),
+            (-half + 34, 75), (-half + 14, 68), (-half + 3, 52), (-half, 36)]
+    return dict(L=L, W=W, bottom=bottom, belt=belt, axle=axle, radius=radius,
+                lower=pts, body_w=W, green_w=158.0,
+                green=[(-120, belt - 2), (108, belt - 2), (78, 128), (42, 146),
+                       (-70, 146), (-94, 134), (-116, 102)],
+                front_glass=[(-4, 94), (96, 94), (48, 141), (-6, 141)],
+                rear_glass=[(-118, 94), (-12, 94), (-10, 141), (-88, 141)],
+                shield=((108, 0, 93), (42, 0, 145)),
+                rear=((-118, 0, 93), (-70, 0, 145)),
+                head_z=66, tail_z=70, grille_z=44, roof=146)
+
+
+def _suv_profile():
+    L, W, bottom, belt, axle, radius = 492.0, 192.0, 22.0, 104.0, 150.0, 38.0
+    half, rx, rz = L / 2, 56.0, 64.0
+    pts = [(-half, bottom), (-axle - rx, bottom)]
+    pts += _arch(-axle, bottom, rx, rz)
+    pts += [(axle - rx, bottom)]
+    pts += _arch(axle, bottom, rx, rz)
+    pts += [(half, bottom), (half, 36), (half - 3, 54), (half - 14, 72),
+            (half - 40, 86), (half - 86, 94), (half - 124, 100), (half - 132, belt),
+            (-half + 132, belt), (-half + 110, 98), (-half + 70, 94),
+            (-half + 38, 86), (-half + 15, 76), (-half + 3, 58), (-half, 42)]
+    return dict(L=L, W=W, bottom=bottom, belt=belt, axle=axle, radius=radius,
+                lower=pts, body_w=W, green_w=168.0,
+                green=[(-150, belt - 2), (112, belt - 2), (84, 140), (58, 176),
+                       (44, 182), (-92, 182), (-112, 166), (-138, 130), (-150, 108)],
+                front_glass=[(-8, 108), (102, 108), (52, 176), (-10, 176)],
+                rear_glass=[(-146, 108), (-16, 108), (-16, 176), (-96, 176)],
+                shield=((112, 0, 105), (58, 0, 180)),
+                rear=((-150, 0, 105), (-92, 0, 180)),
+                head_z=78, tail_z=84, grille_z=54, roof=182)
+
+
+def _van_profile():
+    L, W, bottom, belt, axle, radius = 540.0, 200.0, 22.0, 108.0, 168.0, 36.0
+    half, rx, rz = L / 2, 57.0, 66.0
+    pts = [(-half, bottom), (-axle - rx, bottom)]
+    pts += _arch(-axle, bottom, rx, rz)
+    pts += [(axle - rx, bottom)]
+    pts += _arch(axle, bottom, rx, rz)
+    pts += [(half, bottom), (half, 42), (half - 2, 62), (half - 12, 84),
+            (half - 34, 100), (half - 72, 110), (half - 120, 116), (half - 135, belt),
+            (-half + 120, belt), (-half + 90, 106), (-half + 40, 98),
+            (-half + 12, 82), (-half + 2, 55), (-half, 38)]
+    return dict(L=L, W=W, bottom=bottom, belt=belt, axle=axle, radius=radius,
+                lower=pts, body_w=W, green_w=190.0,
+                green=[(-250, belt - 2), (160, belt - 2), (145, 160), (105, 204),
+                       (98, 210), (-242, 210), (-252, 180), (-252, 128)],
+                front_glass=[(8, 132), (120, 132), (108, 186), (12, 186)],
+                rear_glass=None,
+                shield=((160, 0, 110), (105, 0, 205)),
+                rear=None,
+                head_z=82, tail_z=92, grille_z=58, roof=210)
+
+
+def make_car(name, kind, paint, taxi=False):
+    p = {"sedan": _sedan_profile, "suv": _suv_profile, "van": _van_profile}[kind]()
     dm = ue.new_dynamic_mesh()
-    # main body
-    box(dm, 0, 0, 42, length, width, 52, 0)
-    # lower sides
-    box(dm, 0, 0, 28, length - 20, width + 4, 26, 0)
-    # cabin
-    cab_z = 74 + cabin_h * 0.5
-    box(dm, cab_x, 0, cab_z, cab_len, width - 16, cabin_h, 0)
-    # windows on both sides and front/back
-    box(dm, cab_x, (width - 14) / 2, cab_z + 4, cab_len - 20, 3, cabin_h - 20, 1)
-    box(dm, cab_x, -(width - 14) / 2, cab_z + 4, cab_len - 20, 3, cabin_h - 20, 1)
-    box(dm, cab_x + cab_len / 2 - 2, 0, cab_z + 4, 3, width - 24, cabin_h - 22, 1)
-    box(dm, cab_x - cab_len / 2 + 2, 0, cab_z + 4, 3, width - 24, cabin_h - 22, 1)
-    # hood/trunk slope hints
-    if not van:
-        box(dm, length * 0.37, 0, 66, length * 0.22, width - 10, 12, 0, rot=(0, -8, 0))
-        box(dm, -length * 0.38, 0, 66, length * 0.2, width - 10, 12, 0, rot=(0, 8, 0))
-    # wheels
-    wheel_r = 34 if not suv else 38
-    for x in (-length * 0.31, length * 0.31):
-        for y in (-width / 2 + 10, width / 2 - 10):
-            cyl(dm, x, y, wheel_r, wheel_r, 22, 2, rot=(90, 0, 0))
-            cyl(dm, x, y, wheel_r, wheel_r * 0.55, 24, 3, rot=(90, 0, 0))
-    # lights
-    for y in (-width / 2 + 20, width / 2 - 20):
-        box(dm, length / 2 + 2, y, 55, 6, 18, 10, 4)
-        box(dm, -length / 2 - 2, y, 55, 6, 18, 10, 5)
-    # grille / bumpers
-    box(dm, length / 2 + 3, 0, 38, 5, width - 26, 18, 3)
-    box(dm, -length / 2 - 3, 0, 38, 5, width - 26, 18, 3)
+
+    # painted lower body and greenhouse, both closed extruded solids
+    _side_poly(dm, p["lower"], p["body_w"], 0, 0)
+    _side_poly(dm, p["green"][::-1], p["green_w"], 0, 0)
+    # the extruder leaves the silhouette caps open; close them explicitly
+    _double_panel(dm, p["lower"], p["body_w"] / 2, 0)
+    _double_panel(dm, p["green"], p["green_w"] / 2, 0)
+    # dark floor pan seen through the wheel openings
+    _box(dm, 0, 0, p["bottom"] + 12, p["L"] - 30, p["W"] - 30, 18, 6)
+
+    # side glass sits just proud of the greenhouse caps
+    for sy in (1, -1):
+        y = sy * (p["green_w"] / 2 + 1.0)
+        _side_windows(dm, p["front_glass"], y, 1)
+        if p["rear_glass"]:
+            _side_windows(dm, p["rear_glass"], y, 1)
+    if kind == "van":
+        # rear door glass
+        _box(dm, -p["L"] / 2 + 2, 0, 178, 3, 130, 32, 1)
+
+    _sloped_panel(dm, (p["shield"][0][0], p["shield"][0][2]),
+                  (p["shield"][1][0], p["shield"][1][2]), p["green_w"] - 12, 3.2)
+    if p["rear"]:
+        _sloped_panel(dm, (p["rear"][0][0], p["rear"][0][2]),
+                      (p["rear"][1][0], p["rear"][1][2]), p["green_w"] - 14, 3.2)
+
+    _wheels(dm, p["W"], p["axle"], p["radius"], p["bottom"])
+    _lights(dm, p["L"], p["W"], p["head_z"], p["tail_z"], p["grille_z"], p["bottom"])
+    _mirrors(dm, p["L"], p["W"], p["belt"])
+    _side_details(dm, p["L"], p["W"], p["belt"], p["bottom"])
+
+    if kind == "suv":
+        for sy in (-1, 1):
+            _box(dm, -20, sy * (p["green_w"] / 2 - 6), p["roof"] + 2,
+                 p["L"] - 240, 4, 4, 6)
+    if kind == "van":
+        _box(dm, 10, 0, p["roof"] + 3, 42, 42, 6, 6)  # roof vent
     if taxi:
-        box(dm, cab_x, 0, cab_z + cabin_h / 2 + 16, 50, 22, 14, 0)
-    finish(name, dm, [paint, M("M_Glass_Office"), M("M_Tire"), M("M_Chrome"),
-                      M("M_Headlight"), M("M_Taillight")], folder=VEHICLES)
+        _box(dm, -12, 0, p["roof"] + 8, 52, 24, 14, 0)
+        _box(dm, 15, 0, p["roof"] + 8, 3, 18, 8, 4)
+
+    mats = [M(n) for n in VEHICLE_MATS]
+    if paint:
+        mats[0] = paint if not isinstance(paint, str) else M(paint)
+    finish(name, dm, mats, folder=VEHICLES)
 
 
 def make_vehicles():
-    make_car("SM_Car_Sedan", 460, 185, 60, 52, -10, 210, M("M_Paint_Silver"))
-    make_car("SM_Car_SUV", 490, 200, 66, 70, -10, 240, M("M_Paint_Black"), suv=True)
-    make_car("SM_Car_Taxi", 460, 185, 60, 52, -10, 210, M("M_Paint_Taxi"), taxi=True)
-    make_car("SM_Car_Van", 540, 205, 70, 95, -20, 300, M("M_Paint_White"), van=True)
-    make_car("SM_Car_Red", 450, 185, 60, 50, -10, 205, M("M_Paint_Red"))
-    make_car("SM_Car_Blue", 450, 185, 60, 50, -10, 205, M("M_Paint_Blue"))
+    _ensure_car_materials()
+    make_car("SM_Car_Sedan", "sedan", "M_Paint_Silver")
+    make_car("SM_Car_SUV", "suv", "M_Paint_Black")
+    make_car("SM_Car_Taxi", "sedan", "M_Paint_Taxi", taxi=True)
+    make_car("SM_Car_Van", "van", "M_Paint_White")
+    make_car("SM_Car_Red", "sedan", "M_Paint_Red")
+    make_car("SM_Car_Blue", "sedan", "M_Paint_Blue")
     return "vehicles built"
 
 

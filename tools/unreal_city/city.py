@@ -41,32 +41,48 @@ def clear_labels(prefixes):
 def tune_environment():
     for a in list(EAS.get_all_level_actors()):
         if isinstance(a, unreal.DirectionalLight):
-            a.set_actor_rotation(unreal.Rotator(pitch=-50.0, yaw=135.0, roll=0.0), False)
+            a.set_actor_rotation(unreal.Rotator(pitch=-46.0, yaw=135.0, roll=0.0), False)
             c = a.light_component
             c.set_editor_property("intensity", 9.0)
-            c.set_editor_property("temperature", 6000.0)
+            c.set_editor_property("temperature", 5900.0)
             c.set_editor_property("use_temperature", True)
-            c.set_editor_property("light_color", unreal.Color(r=255, g=255, b=255, a=255))
+            c.set_editor_property("light_color", unreal.Color(r=255, g=252, b=245, a=255))
         elif isinstance(a, unreal.SkyLight):
-            a.light_component.set_editor_property("intensity", 1.6)
+            a.light_component.set_editor_property("intensity", 1.0)
         elif isinstance(a, unreal.ExponentialHeightFog):
             c = a.component
-            c.set_editor_property("fog_density", 0.004)
-            c.set_editor_property("fog_height_falloff", 0.25)
-            c.set_editor_property("volumetric_fog_distance", 18000.0)
-            c.set_editor_property("volumetric_fog_extinction_scale", 0.16)
+            c.set_editor_property("fog_density", 0.0015)
+            c.set_editor_property("fog_height_falloff", 0.15)
+            c.set_editor_property("volumetric_fog_distance", 12000.0)
+            c.set_editor_property("volumetric_fog_extinction_scale", 0.08)
         elif isinstance(a, unreal.VolumetricCloud):
             EAS.destroy_actor(a)
         elif isinstance(a, unreal.PostProcessVolume):
             s = a.get_editor_property("settings")
             s.set_editor_property("override_auto_exposure_min_brightness", True)
-            s.set_editor_property("auto_exposure_min_brightness", 0.4)
+            s.set_editor_property("auto_exposure_min_brightness", 0.8)
             s.set_editor_property("override_auto_exposure_max_brightness", True)
-            s.set_editor_property("auto_exposure_max_brightness", 2.0)
+            s.set_editor_property("auto_exposure_max_brightness", 1.6)
+            s.set_editor_property("override_auto_exposure_bias", False)
             s.set_editor_property("override_bloom_intensity", True)
-            s.set_editor_property("bloom_intensity", 0.5)
+            s.set_editor_property("bloom_intensity", 0.35)
             s.set_editor_property("override_vignette_intensity", True)
-            s.set_editor_property("vignette_intensity", 0.22)
+            s.set_editor_property("vignette_intensity", 0.15)
+            s.set_editor_property("override_motion_blur_amount", True)
+            s.set_editor_property("motion_blur_amount", 0.0)
+            s.set_editor_property("override_color_saturation", True)
+            s.set_editor_property("color_saturation", unreal.Vector4(1.04, 1.04, 1.04, 1.0))
+            s.set_editor_property("override_color_contrast", True)
+            s.set_editor_property("color_contrast", unreal.Vector4(1.03, 1.03, 1.03, 1.0))
+            s.set_editor_property("override_color_gain", False)
+            s.set_editor_property("color_gain", unreal.Vector4(1.0, 1.0, 1.0, 1.0))
+            try:
+                s.set_editor_property("override_ambient_occlusion_intensity", True)
+                s.set_editor_property("ambient_occlusion_intensity", 0.55)
+                s.set_editor_property("override_ambient_occlusion_radius", True)
+                s.set_editor_property("ambient_occlusion_radius", 80.0)
+            except Exception:
+                pass
             a.set_editor_property("settings", s)
 
 
@@ -501,12 +517,17 @@ async def build_street():
     paints = ["M_Paint_Silver", "M_Paint_Black", "M_Paint_White", "M_Paint_Red",
               "M_Paint_Blue", "M_Paint_Taxi"]
     cars = ["SM_Car_Sedan", "SM_Car_SUV", "SM_Car_Taxi", "SM_Car_Van", "SM_Car_Red", "SM_Car_Blue"]
+    # Lane centres: Market parking lanes are y=+-650; central avenue x=+-605;
+    # the outer avenues' kerb lanes are x=+-7895.  Face with the traffic on
+    # that side (right-hand traffic).
     parked = [
-        (-6800, -760, 0), (-4800, -760, 180), (-2800, -760, 0), (2800, -760, 180),
-        (4800, -760, 0), (6800, -760, 180), (9800, -760, 0),
-        (-7400, 760, 180), (-3600, 760, 0), (1600, 760, 180), (5600, 760, 0), (7600, 760, 180),
-        (-7440, -3600, 90), (-7440, 2500, -90), (7440, -3600, 90), (7440, 2500, -90),
-        (-650, -4800, 90), (650, 4800, -90),
+        (-6800, -650, 0), (-4600, -650, 0), (-2800, -650, 0),
+        (2800, -650, 0), (4800, -650, 0), (6800, -650, 0),
+        (-7000, 650, 180), (-5000, 650, 180), (-3000, 650, 180),
+        (3000, 650, 180), (5000, 650, 180), (7000, 650, 180),
+        (-7895, -3600, 90), (-7895, 2500, 90),
+        (7895, -3600, -90), (7895, 2500, -90),
+        (-605, -4800, -90), (605, 4800, 90),
     ]
     for i, (x, y, yaw) in enumerate(parked):
         car_name = cars[i % len(cars)]
