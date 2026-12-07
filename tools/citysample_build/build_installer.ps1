@@ -28,6 +28,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 $iscc = @(
+  "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe",
   "C:\Program Files (x86)\Inno Setup 6\ISCC.exe",
   "C:\Program Files\Inno Setup 6\ISCC.exe"
 ) | Where-Object { Test-Path $_ } | Select-Object -First 1
@@ -49,8 +50,10 @@ $safeName = ($AppName -replace '[^A-Za-z0-9]', '')
 $baseName = "${safeName}Setup"
 $issPath = Join-Path $OutDir "$baseName.iss"
 
-# AppId must stay stable across versions so upgrades replace rather than stack.
-$appId = "{{" + ([guid]::NewGuid().ToString().ToUpper()) + "}}"
+# Stable AppId so a newer installer upgrades instead of installing side by side.
+$md5 = [System.Security.Cryptography.MD5]::Create()
+$hash = $md5.ComputeHash([System.Text.Encoding]::UTF8.GetBytes("CitySampleInstaller|$AppName"))
+$appId = "{{" + ([System.Guid]::new([byte[]]$hash)).ToString().ToUpper() + "}}"
 
 $iss = @"
 [Setup]
@@ -92,7 +95,7 @@ Name: "{autoprograms}\$AppName"; Filename: "{app}\$ExeName"; WorkingDir: "{app}"
 Name: "{autodesktop}\$AppName"; Filename: "{app}\$ExeName"; WorkingDir: "{app}"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\UEPrereqSetup_x64.exe"; Parameters: "/quiet"; StatusMsg: "Installing Unreal Engine prerequisites..."; Flags: waituntilterminated skipifdoesntexist
+Filename: "{app}\Engine\Extras\Redist\en-us\vc_redist.x64.exe"; Parameters: "/quiet /norestart"; StatusMsg: "Installing Microsoft Visual C++ runtime..."; Flags: waituntilterminated skipifdoesntexist
 Filename: "{app}\$ExeName"; Description: "Launch $AppName"; WorkingDir: "{app}"; Flags: nowait postinstall skipifsilent
 
 [UninstallDelete]

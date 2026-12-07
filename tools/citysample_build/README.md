@@ -60,8 +60,15 @@ RunUAT.bat BuildCookRun -project=... -noP4 -platform=Win64 -clientconfig=Shippin
 
 Output lands in `F:\Builds\CitySample\Windows`.
 
-City Sample is enormous (104 GB source project). The cook is memory-hungry;
-on a 32 GB machine keep the page file large and expect a long run.
+Measured on this machine (Ryzen 9 7900X, 32 GB RAM, RTX 4080 Super):
+
+- Cook + stage + archive: **2h 14m**
+- Cooked packages: ~20k
+- Staged build: **18.1 GiB** (17.65 GB `CitySample-Windows.ucas`, 54,501 files in the pak manifest)
+- `Big_City_LVL` renders correctly in the packaged build.
+
+City Sample is memory-hungry but the full cook fits in 32 GB + the system-managed
+page file.
 
 ## 5. Installer
 
@@ -71,12 +78,27 @@ powershell -File tools\citysample_build\build_installer.ps1 ^
 ```
 
 Builds a per-user installer (`%LOCALAPPDATA%\Programs\CitySample`) and emits
-`<name>Setup.exe` plus `-1.bin`, `-2.bin`, ... slices of ~3.9 GB each.
-Inno Setup can produce a single EXE up to ~4 GB; anything larger must be sliced.
+`CitySampleSetup.exe` plus `-1.bin` ... `-5.bin` slices of ~3.63 GiB each
+(18.1 GiB total). Inno Setup 6.5+ allows slices near 4 GB; keep all six files
+in one folder and Setup picks them up automatically.
 
-## Licensing
+The compile takes ~2 minutes; the payload is stored uncompressed because UE
+paks are already Oodle-compressed. Install takes ~2 minutes; silent install:
 
-City Sample content is Epic Games content under the Unreal Engine EULA / Fab
-license. A packaged, non-extractable game build may be shared, but redistributing
-the raw project or its assets is not permitted. Review the Fab listing before
-publishing the installer publicly.
+```
+CitySampleSetup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=D:\Games\CitySample
+```
+
+Verified: silent install → launch → uninstall on this machine.
+
+## 6. Publishing
+
+The installer is 6 files / 18.1 GiB. Free hosting options:
+
+- **GitHub Releases**: needs re-slicing to <2 GiB (10 parts + setup).
+- **Cloudflare R2**: 18 GB costs about $0.27/month, egress free; the 3.63 GiB
+  slices can be uploaded as-is.
+- **Local/external drive**: the slices are already in `F:\Builds\Installer`.
+
+Public redistribution of the packaged build should be checked against the Fab
+listing license; do not publish the raw project or assets.
