@@ -1,0 +1,30 @@
+﻿namespace CitySampleDownloader;
+
+internal sealed record Asset(string Name, long Size, string Sha256);
+
+internal static class Assets
+{
+    public const string Repository = "Nomoshkar/ue-city-test";
+    public const string ReleaseTag = "citysample-windows-v1";
+
+    public static string Url(string name) =>
+        $"https://github.com/{Repository}/releases/download/{ReleaseTag}/{name}";
+
+    public static readonly Asset[] Files =
+    {
+        new("CitySampleSetup.exe", 2099958L, "E3F604482390FBB22C147A02ED5591EC82E9FF477D603309971F9B8D217493FA"),
+        new("CitySampleSetup-1.bin", 1897899776L, "FA20B020153DB3F7A01FB6EEE9A1049CC0CC9BBEC0A2A02AB59002F014EC755A"),
+        new("CitySampleSetup-2.bin", 1900000000L, "CE4ACDDE2F7AAAA84511F43D10FD0D61DA3640669B2A309F1974BD2AC4944EBD"),
+        new("CitySampleSetup-3.bin", 1900000000L, "C1ED97C6B737EC1EB88B15B2A6C69D56F379F6B56A9D4A5B598F43C6034C3DAF"),
+        new("CitySampleSetup-4.bin", 1900000000L, "DCA4E4E82FFF75BE735FF2FFAA38653EA38B2B927AB2CBD054DD33AF689EFBB6"),
+        new("CitySampleSetup-5.bin", 1900000000L, "04941816A41E96D887B42A757D71310FBCF57191EE112395C4D6F6B0765B5969"),
+        new("CitySampleSetup-6.bin", 1900000000L, "B08BD3444EA080FD1C6A68A514368F065BAA471CE622BEA035F361BCBE48BB31"),
+        new("CitySampleSetup-7.bin", 1900000000L, "C0D10B11C577BD11E5A4E0177100115C1DAAB8EBA103809A5C0B4C4A8BFB275D"),
+        new("CitySampleSetup-8.bin", 1900000000L, "C971A65D053A8CB5773207272BC42FCFD8BC56A93A35B59B81380AB4D848761B"),
+        new("CitySampleSetup-9.bin", 1900000000L, "ED2BD94F163C8BFD78CDFED021D8FA3AE048066C6C8EAB7421E3CC7DD0A67C47"),
+        new("CitySampleSetup-10.bin", 1900000000L, "7D4492481EA70507047719D5C4EB8F3ECA232B5BD2A5FB5C1757B9C73F326ADA"),
+        new("CitySampleSetup-11.bin", 448878272L, "3724D27301A3BC3F22ABAB26610CB87A609B76C0490A5FCF519EB2C18700E910"),
+    };
+
+    public static readonly long TotalBytes = Files.Sum(f => f.Size);
+}
